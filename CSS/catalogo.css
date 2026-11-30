@@ -170,7 +170,7 @@
   cursor: pointer;
   list-style: none;
 }
-.acordeon-item summary::-webkit-details-marker { display: none; }
+
 .acordeon-item summary::after {
   content: "+";
   position: absolute;
