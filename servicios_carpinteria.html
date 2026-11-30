@@ -1,0 +1,363 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Carpintería y muebles a medida en Ferre Luis: fabricación, reparaciones del hogar, bricolaje, pintura y despacho a domicilio.">
+
+  <link rel="icon" href="IMG/compartidas/favicons/favicon.ico">
+
+  <link rel="stylesheet" href="CSS/base.css">
+  <link rel="stylesheet" href="CSS/cabecera-pie.css">
+  <link rel="stylesheet" href="CSS/componentes.css">
+  <link rel="stylesheet" href="CSS/servicios.css">
+
+  <title>Carpintería y muebles a medida | Ferre Luis</title>
+</head>
+<body>
+
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- cabecera -->
+  <header class="cabecera">
+    <div class="cab-interior">
+
+      <a href="index.html" class="marca">
+        <img class="marca-logo" src="IMG/compartidas/marca/logo.svg" alt="Logo Ferre Luis">
+        <span class="marca-nombre">
+          <span class="marca-ferre">Ferre</span><span class="marca-luis">Luis</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="interruptor-menu" class="interruptor-menu">
+      <label for="interruptor-menu" class="boton-menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="menu-principal" aria-label="Menú principal">
+        <ul class="menu-lista">
+
+          <li class="menu-item">
+            <a class="menu-enlace" href="index.html">Inicio</a>
+          </li>
+
+          <li class="menu-item">
+            <a class="menu-enlace" href="catalogo.html">Catálogo</a>
+          </li>
+
+          <li class="menu-item tiene-submenu pagina-actual">
+            <a class="menu-enlace" href="servicios_carpinteria.html">Servicios</a>
+            <ul class="submenu">
+              <li><a class="submenu-enlace" href="servicios_carpinteria.html">Carpintería</a></li>
+              <li><a class="submenu-enlace" href="servicios_tecnico_bicis.html">Bicicletas</a></li>
+              <li><a class="submenu-enlace" href="servicios_tecnico_motos.html">Motos</a></li>
+            </ul>
+          </li>
+
+          <li class="menu-item tiene-submenu">
+            <a class="menu-enlace" href="nosotros.html">Acerca de</a>
+            <ul class="submenu">
+              <li><a class="submenu-enlace" href="desarrolladores.html">Desarrolladores</a></li>
+              <li><a class="submenu-enlace" href="nosotros.html">Nosotros</a></li>
+              <li><a class="submenu-enlace" href="ubicacion.html">Ubicación</a></li>
+            </ul>
+          </li>
+
+          <li class="menu-item">
+            <a class="menu-enlace" href="contacto.html">Contacto</a>
+          </li>
+
+          <li class="menu-item">
+            <a class="menu-enlace" href="ayuda.html">Ayuda</a>
+          </li>
+
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- 1. portada interior -->
+    <section class="portada">
+      <img class="portada-imagen" src="IMG/servicios_carpinteria/main.png" alt="">
+      <div class="contenedor portada-cont">
+        <p class="migas"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="servicios_carpinteria.html">Servicios</a><span aria-hidden="true">/</span>Carpintería</p>
+        <h1 class="titulo-pagina">Carpintería y muebles a medida</h1>
+        <p class="entradilla">Diseñamos, fabricamos y reparamos muebles y estructuras de madera según tus medidas. Renovamos tu hogar y lo equipamos como te mereces.</p>
+        <div class="acciones-pagina">
+          <a class="boton boton-claro" href="contacto.html">Pedir presupuesto</a>
+          <a class="boton btn-contorno" href="#que-hacemos">Ver qué hacemos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. pestañas entre servicios -->
+    <nav class="pestanas" aria-label="Servicios">
+      <ul class="contenedor pestanas-lista">
+        <li><a href="#explorar_servicios">Nuestros servicios</a></li>
+        <li><a href="#explorar_servicios"> > </a></li>
+        <li><a href="servicios_carpinteria.html" aria-current="page">Carpintería</a></li>
+        <li><a href="servicios_tecnico_bicis.html">Bicicletas</a></li>
+        <li><a href="servicios_tecnico_motos.html">Motos</a></li>
+      </ul>
+    </nav>
+
+    <!-- 3. datos rápidos -->
+    <section class="datos-servicio" aria-label="Por qué elegirnos">
+      <ul class="contenedor datos-serv-lista">
+        <li class="dato-servicio">
+          <h2 class="dato-serv-tit">Hecho a tu medida</h2>
+          <p class="dato-serv-txt">Cada pieza se diseña según tu espacio y el uso que le darás.</p>
+        </li>
+        <li class="dato-servicio">
+          <h2 class="dato-serv-tit">Materiales seleccionados</h2>
+          <p class="dato-serv-txt">Madera, MDF y herrajes también disponibles en nuestro catálogo.</p>
+        </li>
+        <li class="dato-servicio">
+          <h2 class="dato-serv-tit">Trabajo garantizado</h2>
+          <p class="dato-serv-txt">Carpintería y muebles con respaldo después de la entrega.</p>
+        </li>
+        <li class="dato-servicio">
+          <h2 class="dato-serv-tit">Con cita previa</h2>
+          <p class="dato-serv-txt">Agenda tu visita o pasa por nuestras instalaciones.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. lo que ofrecemos -->
+    <section class="seccion" id="que-hacemos">
+      <div class="contenedor">
+
+        <div class="cabecera-seccion">
+          <h2 class="titulo-seccion">Lo que ofrecemos</h2>
+          <p class="subtitulo">Desde comprar lo necesario para tu proyecto hasta dejarlo listo en tu casa.</p>
+        </div>
+
+        <ul class="rej-servicios">
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_carpinteria/tools.jpg" alt="Herramientas de bricolaje">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Venta de artículos de bricolaje</h3>
+              <p class="serv-texto">Herramientas, tornillería, adhesivos y accesorios para tus propios proyectos.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_carpinteria/home-repairs.jpg" alt="Reparación de muebles del hogar">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Reparaciones dedicadas al hogar</h3>
+              <p class="serv-texto">Puertas, closets, estantes y muebles que necesitan ajuste, refuerzo o cambio de piezas.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_carpinteria/express.jpg" alt="Entrega de materiales a domicilio">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Despacho express a domicilio</h3>
+              <p class="serv-texto">Materiales y herramientas entregados donde los necesites.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_carpinteria/paints.jpg" alt="Pinturas y acabados">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Pintura y decoraciones</h3>
+              <p class="serv-texto">Pinturas, barnices y acabados para renovar ambientes y proteger la madera.</p>
+            </div>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- 5. trabajos más pedidos + panel de cita -->
+    <section class="seccion seccion-alterna">
+      <div class="contenedor detalle-servicio">
+
+        <div>
+          <h2 class="titulo-seccion">Trabajos más pedidos</h2>
+          <p class="subtitulo">Si no ves lo que buscas, cuéntanos tu idea: lo evaluamos contigo.</p>
+          <ul class="lista-verif">
+            <li>Closets y vestidores</li>
+            <li>Cocinas integrales</li>
+            <li>Escritorios y muebles de oficina</li>
+            <li>Puertas y marcos</li>
+            <li>Estantes y libreros</li>
+            <li>Restauración de muebles</li>
+          </ul>
+        </div>
+
+        <aside class="panel-servicio">
+          <h2 class="panel-serv-tit">Agenda una cita</h2>
+          <p class="panel-serv-txt">Cuéntanos qué necesitas, agenda una cita o visita nuestras instalaciones.</p>
+          <a class="boton boton-claro" href="contacto.html">Ir a contacto</a>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- 6. cómo trabajamos -->
+    <section class="seccion">
+      <div class="contenedor">
+
+        <div class="cabecera-seccion">
+          <h2 class="titulo-seccion">Cómo trabajamos</h2>
+          <p class="subtitulo">Cuatro pasos, sin sorpresas.</p>
+        </div>
+
+        <ol class="pasos-servicio">
+          <li class="paso-servicio">
+            <h3 class="paso-serv-tit">Cuéntanos tu idea</h3>
+            <p class="paso-serv-txt">Escríbenos o visítanos con medidas, fotos o referencias.</p>
+          </li>
+          <li class="paso-servicio">
+            <h3 class="paso-serv-tit">Recibe tu presupuesto</h3>
+            <p class="paso-serv-txt">Te explicamos materiales, acabados y costo antes de empezar.</p>
+          </li>
+          <li class="paso-servicio">
+            <h3 class="paso-serv-tit">Fabricamos tu pieza</h3>
+            <p class="paso-serv-txt">Trabajamos en el taller con materiales seleccionados.</p>
+          </li>
+          <li class="paso-servicio">
+            <h3 class="paso-serv-tit">Entrega y revisión</h3>
+            <p class="paso-serv-txt">Revisamos el resultado contigo y te indicamos cómo cuidarlo.</p>
+          </li>
+        </ol>
+
+      </div>
+    </section>
+
+    <!-- 7. preguntas frecuentes -->
+    <section class="seccion seccion-alterna">
+      <div class="contenedor preg-rejilla">
+
+        <div>
+          <h2 class="titulo-seccion">Preguntas frecuentes</h2>
+          <p class="subtitulo">Lo que más nos preguntan antes de empezar.</p>
+          <p class="preguntas-mas"><a class="enlace-flecha" href="contacto.html">¿Tienes otra pregunta? Escríbenos</a></p>
+        </div>
+
+        <div class="preguntas">
+          <details>
+            <summary>¿Puedo llevar mis medidas o un diseño propio?</summary>
+            <div class="preguntas-cuerpo"><p>Sí. Trae medidas, fotos o referencias y lo adaptamos a lo que necesitas.</p></div>
+          </details>
+          <details>
+            <summary>¿Reparan muebles que no compré aquí?</summary>
+            <div class="preguntas-cuerpo"><p>Evaluamos cada caso. Escríbenos con fotos y te decimos si es posible repararlo.</p></div>
+          </details>
+          <details>
+            <summary>¿Venden los materiales por separado?</summary>
+            <div class="preguntas-cuerpo"><p>Sí. Tenemos materiales de madera, herramientas y maquinaria en nuestro catálogo.</p></div>
+          </details>
+          <details>
+            <summary>¿Cómo agendo una cita?</summary>
+            <div class="preguntas-cuerpo"><p>Desde la página de contacto o visitándonos en la tienda.</p></div>
+          </details>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. productos relacionados -->
+    <section class="seccion">
+      <div class="contenedor">
+
+        <div class="cabecera-seccion">
+          <h2 class="titulo-seccion">Productos relacionados</h2>
+          <p class="subtitulo">Recomendados por nuestros clientes y proveedores.</p>
+        </div>
+
+        <ul class="rel-lista">
+          <li>
+            <a class="relacionado" href="catalogo.html">
+              <h3 class="rel-titulo">Materiales de madera</h3>
+              <p class="rel-texto">Tablas, listones, MDF, láminas y herrajes.</p>
+            </a>
+          </li>
+          <li>
+            <a class="relacionado" href="catalogo.html">
+              <h3 class="rel-titulo">Herramientas manuales</h3>
+              <p class="rel-texto">Medición, corte, ajuste y acabado.</p>
+            </a>
+          </li>
+          <li>
+            <a class="relacionado" href="catalogo.html">
+              <h3 class="rel-titulo">Maquinaria eléctrica</h3>
+              <p class="rel-texto">Taladros, sierras y lijadoras.</p>
+            </a>
+          </li>
+          <li>
+            <a class="relacionado" href="catalogo.html">
+              <h3 class="rel-titulo">Pinturas y acabados</h3>
+              <p class="rel-texto">Para renovar y proteger tus muebles.</p>
+            </a>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- pie de página -->
+  <footer class="pie">
+    <div class="pie-interior">
+      <div class="pie-cuadricula">
+
+        <div class="pie-marca">
+          <a class="pie-logo" href="index.html">
+            <img src="IMG/compartidas/marca/Logo_footer.svg" alt="" width="56" height="56">
+            <span class="pie-nombre">Ferre<span class="pie-nombre-luis">Luis</span></span>
+          </a>
+          <p class="pie-descripcion">Suministros profesionales, carpintería técnica, fabricación de muebles y mantenimiento de vehículos de dos ruedas. Calidad excepcional sobre los estándares comunes.</p>
+          <ul class="pie-redes">
+            <li><a href="#" aria-label="Facebook"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="20" height="20"></a></li>
+            <li><a href="#" aria-label="Instagram"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="20" height="20"></a></li>
+            <li><a href="https://wa.me/584127614080" target="_blank" rel="noopener" aria-label="WhatsApp de Ferre Luis"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="20" height="20"></a></li>
+          </ul>
+        </div>
+
+        <nav aria-label="Secciones del sitio">
+          <h2 class="pie-titulo">Explorar</h2>
+          <ul class="pie-enlaces">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="desarrolladores.html">Desarrolladores</a></li>
+            <li><a href="ubicacion.html">Ubicación</a></li>
+            <li><a href="ayuda.html">Ayuda</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Servicios">
+          <h2 class="pie-titulo">Servicios</h2>
+          <ul class="pie-enlaces">
+            <li><a href="servicios_carpinteria.html">Carpintería</a></li>
+            <li><a href="servicios_tecnico_bicis.html">Bicicletas</a></li>
+            <li><a href="servicios_tecnico_motos.html">Motos</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="pie-titulo">Visítanos</h2>
+          <address class="pie-contacto">
+            <p><span class="pie-etiqueta">Dirección</span>Av. Circunvalación con calle 18 sector La Vaquera</p>
+            <p><span class="pie-etiqueta">Teléfono</span>+58 412-7614080 · +58 412-7851013</p>
+            <p><span class="pie-etiqueta">Horario</span>Lunes a sábado, 8:00 a. m. a 5:00 p. m.</p>
+          </address>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="pie-inferior">
+      <div class="pie-interior pie-inf-interior">
+        <p>© 2026 Ferre Luis. Todos los derechos reservados.</p>
+        <p>canal de soporte del equipo de desarrolladores: lgmsteam@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
