@@ -1,0 +1,27 @@
+/* desarrolladores.css */
+
+/* 1. el proyecto */
+.proyecto-lista {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.proyecto {
+  padding: 24px 24px 26px;
+  background-color: var(--blanco);
+  border: 1px solid var(--borde);
+  border-top: 5px solid var(--azul-pizarra);
+  border-radius: var(--radio);
+}
+
+.proyecto-titulo { font-size: 1.6rem; }
+.proyecto-texto {
+  margin-top: 8px;
+  color: var(--texto-suave);
+}
+
+/* 2. responsive */
+@media (max-width: 860px) {
+  .proyecto-lista { grid-template-columns: 1fr; }
+}

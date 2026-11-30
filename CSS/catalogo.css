@@ -1,0 +1,216 @@
+/* catalogo.css */
+
+/* 1. carrusel de portada */
+.banner-carrusel {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  background-color: var(--gris-fondo);
+}
+
+.banner-pista {
+  display: flex;
+  width: 300%;
+  height: 100%;
+  animation: carrusel-portada 15s infinite ease-in-out;
+}
+
+.banner-diap {
+  flex-shrink: 0;
+  width: 33.333%;
+  height: 100%;
+}
+.banner-imagen {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@keyframes carrusel-portada {
+  0%, 25%   { transform: translateX(0); }
+  33%, 58%  { transform: translateX(-33.333%); }
+  66%, 91%  { transform: translateX(-66.666%); }
+  100%      { transform: translateX(0); }
+}
+
+.banner-carrusel::before,
+.banner-carrusel::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  left: 0;
+  height: 70px;
+  pointer-events: none;
+}
+.banner-carrusel::before {
+  top: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0));
+}
+.banner-carrusel::after {
+  bottom: 0;
+  background: linear-gradient(to top, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0));
+}
+
+/* 2. barra de beneficios */
+.barra-benef {
+  border-bottom: 1px solid var(--borde);
+}
+.barra-lista {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+  gap: 20px;
+  padding-block: 25px;
+}
+
+.barra-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.barra-icono {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+.barra-tit {
+  margin-bottom: 4px;
+  font-family: var(--fuente-texto);
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--azul-marino);
+  text-transform: uppercase;
+}
+.barra-txt {
+  font-size: 0.75rem;
+  color: var(--texto-suave);
+}
+
+/* 3. carruseles de productos (marquesina infinita) */
+.carrusel {
+  position: relative;
+  padding-block: 20px;
+  overflow: hidden;
+}
+
+.carrusel-pista {
+  display: flex;
+  width: max-content;
+  animation: carrusel-infinito 35s linear infinite;
+}
+.carrusel-pista:hover { animation-play-state: paused; }
+
+.carrusel-grupo {
+  display: flex;
+  gap: 20px;
+  padding-right: 20px;
+}
+
+@keyframes carrusel-infinito {
+  0%   { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+.carrusel .tarjeta-producto { flex: 0 0 220px; }
+
+/* 4. compra por departamento */
+.deptos-rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.departamento {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 250px;
+  padding: 20px;
+  text-decoration: none;
+  background-color: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+}
+.departamento img {
+  max-width: 80%;
+  max-height: 80%;
+  object-fit: contain;
+}
+
+.depto-titulo {
+  position: absolute;
+  bottom: 20px;
+  display: block;
+  width: 90%;
+  padding: 10px 5px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--blanco);
+  text-align: center;
+  text-transform: uppercase;
+  background-color: rgba(2, 28, 53, 0.85);
+  border-radius: 4px;
+}
+
+/* 5. acordeón de información adicional */
+.acordeon-item {
+  margin-bottom: 10px;
+  background-color: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio-pequeno);
+}
+.acordeon-item summary {
+  position: relative;
+  padding: 15px 20px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.acordeon-item summary::-webkit-details-marker { display: none; }
+.acordeon-item summary::after {
+  content: "+";
+  position: absolute;
+  right: 20px;
+  font-size: 1.25rem;
+  color: var(--azul-pizarra);
+}
+.acordeon-item[open] summary {
+  background-color: var(--gris-suave);
+  border-bottom: 1px solid var(--borde);
+}
+.acordeon-item[open] summary::after { content: "−"; }
+
+.acordeon-cont {
+  padding: 20px;
+  font-size: 0.875rem;
+  color: var(--texto-suave);
+  background-color: var(--blanco);
+}
+
+/* 6. responsive y movimiento reducido */
+@media (max-width: 768px) {
+  .banner-carrusel { height: 240px; }
+  .banner-carrusel::before,
+  .banner-carrusel::after { height: 40px; }
+
+  .barra-lista {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-block: 20px;
+  }
+  .carrusel .tarjeta-producto { flex: 0 0 180px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner-pista { animation: none; }
+  .carrusel-pista {
+    width: auto;
+    animation: none;
+    flex-wrap: wrap;
+  }
+  .carrusel-grupo[aria-hidden="true"] { display: none; }
+}

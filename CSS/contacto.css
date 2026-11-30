@@ -1,0 +1,171 @@
+/* contacto.css */
+
+/* 1. sección y cuadrícula general */
+.contacto {
+  padding-top: clamp(24px, 3.5vw, 40px);
+  padding-bottom: clamp(48px, 6vw, 72px);
+  background-color: var(--gris-fondo);
+}
+
+.contacto-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 32px;
+  align-items: stretch;
+}
+
+/* 2. tarjeta del formulario */
+.formulario {
+  display: grid;
+  gap: 18px;
+  padding: clamp(24px, 4vw, 40px);
+  background-color: var(--blanco);
+  border: 1px solid var(--gris-claro);
+  border-top: 6px solid var(--azul-pizarra);
+  border-radius: var(--radio);
+}
+
+.formulario-fila {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo-etiqueta {
+  margin-bottom: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--azul-marino);
+  text-transform: uppercase;
+}
+
+/* 3. campos del formulario */
+.campo-entrada {
+  width: 100%;
+  padding: 0 14px;
+  height: 2.7rem;
+  font-size: 0.95rem;
+  color: var(--azul-marino);
+  background-color: var(--blanco);
+  border: 1.5px solid var(--gris-claro);
+  border-radius: var(--radio-pequeno);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.campo-entrada::placeholder { color: #9ca3af; }
+.campo-entrada:focus {
+  border-color: var(--azul-pizarra);
+  box-shadow: 0 0 0 3px rgba(53, 102, 134, 0.15);
+}
+
+.campo-mensaje {
+  height: auto;
+  min-height: 7.5rem;
+  padding: 12px 14px;
+  resize: vertical;
+}
+
+.formulario-envio {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+.formulario-boton {
+  padding: 0 32px;
+  height: 2.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--blanco);
+  cursor: pointer;
+  background-color: var(--azul-pizarra);
+  border: 0;
+  border-radius: var(--radio-boton);
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+.formulario-boton:hover  { background-color: var(--azul-marino); }
+.formulario-boton:active { transform: scale(0.98); }
+
+/* 4. tarjeta lateral con el logo */
+.contacto-info {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.contacto-tarjeta {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: clamp(32px, 5vw, 48px) 24px;
+  text-align: center;
+  background-color: var(--blanco);
+  border: 1px solid var(--gris-claro);
+  border-top: 6px solid var(--azul-pizarra);
+  border-radius: var(--radio);
+}
+
+.contacto-logo {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  margin-bottom: 18px;
+  transition: transform 0.25s ease;
+}
+.contacto-logo:hover { transform: scale(1.03); }
+
+.contacto-nombre {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  font-family: var(--fuente-marca);
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.contacto-nombre .marca-ferre { color: var(--azul-marino); }
+.contacto-nombre .marca-luis  { color: var(--azul-pizarra); }
+
+.contacto-datos {
+  margin-top: 18px;
+  font-style: normal;
+  line-height: 1.7;
+  color: var(--texto-suave);
+}
+.contacto-datos a {
+  color: var(--azul-pizarra);
+  text-decoration: none;
+}
+.contacto-datos a:hover { text-decoration: underline; }
+
+/* 5. responsive */
+@media (max-width: 860px) {
+  .contacto-grid { grid-template-columns: 1fr; }
+  .contacto-tarjeta {
+    min-height: 240px;
+    padding: 32px 20px;
+  }
+}
+
+@media (max-width: 560px) {
+  .formulario-fila { grid-template-columns: 1fr; }
+  .formulario-envio { justify-content: stretch; }
+  .formulario-boton { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contacto-logo { transition: none; }
+  .contacto-logo:hover { transform: none; }
+  .formulario-boton:active { transform: none; }
+}

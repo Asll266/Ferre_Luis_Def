@@ -1,0 +1,534 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de Ferre Luis: herramientas, maquinaria eléctrica, materiales de madera, repuestos de motos y bicicletas, pintura y soldadura.">
+
+  <link rel="icon" href="IMG/compartidas/favicons/favicon.ico">
+
+  <link rel="stylesheet" href="CSS/base.css">
+  <link rel="stylesheet" href="CSS/cabecera-pie.css">
+  <link rel="stylesheet" href="CSS/componentes.css">
+  <link rel="stylesheet" href="CSS/catalogo.css">
+
+  <title>Ferretería Ferre Luis · Productos</title>
+</head>
+<body>
+
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- cabecera -->
+  <header class="cabecera">
+    <div class="cab-interior">
+
+      <a href="index.html" class="marca">
+        <img class="marca-logo" src="IMG/compartidas/marca/logo.svg" alt="Logo Ferre Luis">
+        <span class="marca-nombre">
+          <span class="marca-ferre">Ferre</span><span class="marca-luis">Luis</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="interruptor-menu" class="interruptor-menu">
+      <label for="interruptor-menu" class="boton-menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="menu-principal" aria-label="Menú principal">
+        <ul class="menu-lista">
+
+          <li class="menu-item">
+            <a class="menu-enlace" href="index.html">Inicio</a>
+          </li>
+
+          <li class="menu-item pagina-actual">
+            <a class="menu-enlace" href="catalogo.html">Catálogo</a>
+          </li>
+
+          <li class="menu-item tiene-submenu">
+            <a class="menu-enlace" href="servicios_carpinteria.html">Servicios</a>
+            <ul class="submenu">
+              <li><a class="submenu-enlace" href="servicios_carpinteria.html">Carpintería</a></li>
+              <li><a class="submenu-enlace" href="servicios_tecnico_bicis.html">Bicicletas</a></li>
+              <li><a class="submenu-enlace" href="servicios_tecnico_motos.html">Motos</a></li>
+            </ul>
+          </li>
+
+          <li class="menu-item tiene-submenu">
+            <a class="menu-enlace" href="nosotros.html">Acerca de</a>
+            <ul class="submenu">
+              <li><a class="submenu-enlace" href="desarrolladores.html">Desarrolladores</a></li>
+              <li><a class="submenu-enlace" href="nosotros.html">Nosotros</a></li>
+              <li><a class="submenu-enlace" href="ubicacion.html">Ubicación</a></li>
+            </ul>
+          </li>
+
+          <li class="menu-item">
+            <a class="menu-enlace" href="contacto.html">Contacto</a>
+          </li>
+
+          <li class="menu-item">
+            <a class="menu-enlace" href="ayuda.html">Ayuda</a>
+          </li>
+
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <h1 class="oculto-visual">Catálogo de productos de Ferre Luis</h1>
+
+    <!-- 1. carrusel de portada -->
+    <section class="banner-carrusel" aria-label="Ofertas destacadas">
+      <div class="banner-pista">
+        <div class="banner-diap">
+          <img src="IMG/productos/banners/banner_herramientas_35.jpg" alt="Herramientas de taller" class="banner-imagen">
+        </div>
+        <div class="banner-diap">
+          <img src="IMG/productos/banners/banner_bicicletas_32.jpg" alt="Bicicletas" class="banner-imagen">
+        </div>
+        <div class="banner-diap">
+          <img src="IMG/productos/banners/banner_herramientas_42.jpg" alt="Herramientas manuales" class="banner-imagen">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. barra de beneficios -->
+    <section class="barra-benef">
+      <ul class="contenedor barra-lista">
+
+        <li class="barra-item">
+          <img class="barra-icono" src="IMG/productos/beneficios/precioscolor.png" alt="">
+          <div>
+            <h2 class="barra-tit">Precios a BCV</h2>
+            <p class="barra-txt">Pagos en bolívares a la tasa oficial BCV del día</p>
+          </div>
+        </li>
+
+        <li class="barra-item">
+          <img class="barra-icono" src="IMG/productos/beneficios/pagoscolor.png" alt="">
+          <div>
+            <h2 class="barra-tit">Pago seguro</h2>
+            <p class="barra-txt">Pago 100% seguro</p>
+          </div>
+        </li>
+
+        <li class="barra-item">
+          <img class="barra-icono" src="IMG/productos/beneficios/soportecolor.png" alt="">
+          <div>
+            <h2 class="barra-tit">Soporte</h2>
+            <p class="barra-txt">Lunes a sábado de 8:00 a. m. a 5:00 p. m.</p>
+          </div>
+        </li>
+
+      </ul>
+    </section>
+
+    <!-- 3. productos nuevos -->
+    <section class="seccion">
+      <div class="contenedor">
+
+        <h2 class="titulo-seccion">Productos nuevos</h2>
+
+        <div class="carrusel">
+          <div class="carrusel-pista">
+
+            <div class="carrusel-grupo">
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(7).html">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/bici_montaniera.png" alt="Bicicleta de montaña">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">BICICLETAS</span>
+                    <h3 class="prod-nombre">Bicicleta de Montaña Rin 29</h3>
+                    <p class="prod-precio">$250.00</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(8).html">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/CadenaAcero.png" alt="Cadena de acero">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">FERRETERÍA</span>
+                    <h3 class="prod-nombre">Cadena de Acero Reforzada 2m</h3>
+                    <p class="prod-precio">$24.99</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(5).html">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/Pintura_Azul.jpg" alt="Pintura ecológica azul Pacífico">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">PINTURAS</span>
+                    <h3 class="prod-nombre">Pintura Ecológica ECOACRILICO SATINADO 1 Galón Azul Pacífico</h3>
+                    <p class="prod-precio">$28.30</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(3).html">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/Mascara_Soldar.jpg" alt="Máscara de soldar">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">SOLDADURA</span>
+                    <h3 class="prod-nombre">Máscara de Soldar Fotocromática</h3>
+                    <p class="prod-precio">$35.00</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(4).html">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/Rin_20.png" alt="Rin 20">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">BICICLETAS</span>
+                    <h3 class="prod-nombre">Par de Rin 20</h3>
+                    <p class="prod-precio">$68.00</p>
+                  </div>
+                </a>
+              </article>
+            </div>
+
+            <div class="carrusel-grupo" aria-hidden="true">
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(7).html" tabindex="-1">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/bici_montaniera.png" alt="">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">BICICLETAS</span>
+                    <h3 class="prod-nombre">Bicicleta de Montaña Rin 29</h3>
+                    <p class="prod-precio">$250.00</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(8).html" tabindex="-1">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/CadenaAcero.png" alt="">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">FERRETERÍA</span>
+                    <h3 class="prod-nombre">Cadena de Acero Reforzada 2m</h3>
+                    <p class="prod-precio">$24.99</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(5).html" tabindex="-1">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/Pintura_Azul.jpg" alt="">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">PINTURAS</span>
+                    <h3 class="prod-nombre">Pintura Ecológica ECOACRILICO SATINADO 1 Galón Azul Pacífico</h3>
+                    <p class="prod-precio">$28.30</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(3).html" tabindex="-1">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/Mascara_Soldar.jpg" alt="">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">SOLDADURA</span>
+                    <h3 class="prod-nombre">Máscara de Soldar Fotocromática</h3>
+                    <p class="prod-precio">$35.00</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(4).html" tabindex="-1">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/Rin_20.png" alt="">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">BICICLETAS</span>
+                    <h3 class="prod-nombre">Par de Rin 20</h3>
+                    <p class="prod-precio">$68.00</p>
+                  </div>
+                </a>
+              </article>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. productos destacados -->
+    <section class="seccion">
+      <div class="contenedor">
+
+        <h2 class="titulo-seccion">Productos destacados</h2>
+
+        <div class="carrusel">
+          <div class="carrusel-pista">
+
+            <div class="carrusel-grupo">
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(10).html" tabindex="-1">
+                  <div class="prod-img">
+                    <span class="prod-etiqueta">OFERTA</span>
+                    <img src="IMG/compartidas/tarjetas/CauchoMoto.png" alt="Motocicleta">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">MOTOS</span>
+                    <h3 class="prod-nombre">Caucho para Moto Michelin Pilot Street</h3>
+                    <p class="prod-precio">$119,99</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(2).html" tabindex="-1">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/KitParches.png" alt="Repuesto de bicicleta">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">BICICLETAS</span>
+                    <h3 class="prod-nombre">Kit de Parches para motos/bicicletas</h3>
+                    <p class="prod-precio">$5</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(9).html" tabindex="-1">
+                  <div class="prod-img">
+                    <span class="prod-etiqueta">OFERTA</span>
+                    <img src="IMG/compartidas/tarjetas/CandadoCisa.jpg" alt="Candado">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">SEGURIDAD</span>
+                    <h3 class="prod-nombre">Candado Anticizalla Cisa 94MM</h3>
+                    <p class="prod-precio">$72.35</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(6).html" tabindex="-1">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/KitTaller.png" alt="Kit de taller">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">HERRAMIENTAS</span>
+                    <h3 class="prod-nombre">Set de Herramientas para Taller</h3>
+                    <p class="prod-precio">$40.00</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(1).html" tabindex="-1">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/cautin.jpg" alt="Cautín">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">SOLDADURA</span>
+                    <h3 class="prod-nombre">Cautin Electrico 60W Tipo Lapiz Troen</h3>
+                    <p class="prod-precio">$5</p>
+                  </div>
+                </a>
+              </article>
+            </div>
+
+            <div class="carrusel-grupo" aria-hidden="true">
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(10).html" tabindex="-1">
+                  <div class="prod-img">
+                    <span class="prod-etiqueta">OFERTA</span>
+                    <img src="IMG/compartidas/tarjetas/CauchoMoto.png" alt="">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">MOTOS</span>
+                    <h3 class="prod-nombre">Caucho para Moto Michelin Pilot Street</h3>
+                    <p class="prod-precio">$119,99</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(2).html" tabindex="-1">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/KitParches.png" alt="">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">BICICLETAS</span>
+                    <h3 class="prod-nombre">Kit de Parches para motos/bicicletas</h3>
+                    <p class="prod-precio">$5</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(9).html" tabindex="-1">
+                  <div class="prod-img">
+                    <span class="prod-etiqueta">OFERTA</span>
+                    <img src="IMG/compartidas/tarjetas/CandadoCisa.jpg" alt="">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">SEGURIDAD</span>
+                    <h3 class="prod-nombre">Candado Anticizalla Cisa 94MM</h3>
+                    <p class="prod-precio">$72.35</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(6).html" tabindex="-1">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/KitTaller.png" alt="">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">HERRAMIENTAS</span>
+                    <h3 class="prod-nombre">Set de Herramientas para Taller</h3>
+                    <p class="prod-precio">$40.00</p>
+                  </div>
+                </a>
+              </article>
+              <article class="tarjeta-producto">
+                <a class="prod-cuerpo" href="productos/producto%20(1).html" tabindex="-1">
+                  <div class="prod-img">
+                    <img src="IMG/compartidas/tarjetas/cautin.jpg" alt="">
+                  </div>
+                  <div class="prod-info">
+                    <span class="prod-cat">SOLDADURA</span>
+                    <h3 class="prod-nombre">Cautin Electrico 60W Tipo Lapiz Troen</h3>
+                    <p class="prod-precio">$5</p>
+                  </div>
+                </a>
+              </article>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. comprar por departamento -->
+    <section class="seccion">
+      <div class="contenedor">
+
+        <h2 class="titulo-seccion">Comprar por departamento</h2>
+
+        <div class="deptos-rejilla">
+          <a href="catalogo.html" class="departamento">
+            <img src="IMG/productos/categorias/herramientas.png" alt="Herramientas">
+            <span class="depto-titulo">Herramientas</span>
+          </a>
+          <a href="servicios_carpinteria.html" class="departamento">
+            <img src="IMG/productos/categorias/carpinteria.png" alt="Carpintería">
+            <span class="depto-titulo">Carpintería</span>
+          </a>
+          <a href="servicios_tecnico_motos.html" class="departamento">
+            <img src="IMG/productos/categorias/moto.png" alt="Motos">
+            <span class="depto-titulo">Motocicletas</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. información adicional (acordeón) -->
+    <section class="seccion">
+      <div class="contenedor">
+
+        <h2 class="titulo-seccion">Información adicional</h2>
+
+        <div>
+          <details class="acordeon-item">
+            <summary>Políticas de Envío y Entrega</summary>
+            <div class="acordeon-cont">
+              <p>Las entregas se coordinan al confirmar el pedido: escríbenos o llama y te indicamos disponibilidad, costo y tiempo según tu zona. También puedes retirar en el local.</p>
+            </div>
+          </details>
+
+          <details class="acordeon-item">
+            <summary>Preguntas Frecuentes (FAQ)</summary>
+            <div class="acordeon-cont">
+              <p>Las dudas más comunes están respondidas en la sección Ayuda. Si la tuya no aparece allí, escríbenos por el formulario de contacto y te contestamos en horario de atención.</p>
+            </div>
+          </details>
+
+          <details class="acordeon-item">
+            <summary>Garantías y Devoluciones</summary>
+            <div class="acordeon-cont">
+              <p>Todos los productos llevan garantía. Guarda la factura de compra: con ella gestionamos el cambio o la reparación en el local, según el caso.</p>
+            </div>
+          </details>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- pie de página -->
+  <footer class="pie">
+    <div class="pie-interior">
+      <div class="pie-cuadricula">
+
+        <div class="pie-marca">
+          <a class="pie-logo" href="index.html">
+            <img src="IMG/compartidas/marca/Logo_footer.svg" alt="" width="56" height="56">
+            <span class="pie-nombre">Ferre<span class="pie-nombre-luis">Luis</span></span>
+          </a>
+          <p class="pie-descripcion">Suministros profesionales, carpintería técnica, fabricación de muebles y mantenimiento de vehículos de dos ruedas. Calidad excepcional sobre los estándares comunes.</p>
+          <ul class="pie-redes">
+            <li><a href="#" aria-label="Facebook"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="20" height="20"></a></li>
+            <li><a href="#" aria-label="Instagram"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="20" height="20"></a></li>
+            <li><a href="https://wa.me/584127614080" target="_blank" rel="noopener" aria-label="WhatsApp de Ferre Luis"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="20" height="20"></a></li>
+          </ul>
+        </div>
+
+        <nav aria-label="Secciones del sitio">
+          <h2 class="pie-titulo">Explorar</h2>
+          <ul class="pie-enlaces">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="desarrolladores.html">Desarrolladores</a></li>
+            <li><a href="ubicacion.html">Ubicación</a></li>
+            <li><a href="ayuda.html">Ayuda</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Servicios">
+          <h2 class="pie-titulo">Servicios</h2>
+          <ul class="pie-enlaces">
+            <li><a href="servicios_carpinteria.html">Carpintería</a></li>
+            <li><a href="servicios_tecnico_bicis.html">Bicicletas</a></li>
+            <li><a href="servicios_tecnico_motos.html">Motos</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="pie-titulo">Visítanos</h2>
+          <address class="pie-contacto">
+            <p><span class="pie-etiqueta">Dirección</span>Av. Circunvalación con calle 18 sector La Vaquera</p>
+            <p><span class="pie-etiqueta">Teléfono</span>+58 412-7614080 · +58 412-7851013</p>
+            <p><span class="pie-etiqueta">Horario</span>Lunes a sábado, 8:00 a. m. a 5:00 p. m.</p>
+          </address>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="pie-inferior">
+      <div class="pie-interior pie-inf-interior">
+        <p>© 2026 Ferre Luis. Todos los derechos reservados.</p>
+        <p>canal de soporte del equipo de desarrolladores: lgmsteam@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

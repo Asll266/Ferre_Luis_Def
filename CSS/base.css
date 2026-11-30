@@ -1,0 +1,240 @@
+/* base.css */
+
+/* 1. variables para los estilos */
+:root {
+  color-scheme: only light;
+
+  --azul-marino:   #0a192f;
+  --azul-pizarra:  #356686;
+  --azul-petroleo: #224155;
+  --azul-profundo: #021424;
+  --azul-negro:    #010d18;
+
+  --gris-claro:  #d1d5db;
+  --gris-fondo:  #e8eaeb;
+  --gris-suave:  #f8f9fa;
+  --blanco:      #ffffff;
+  --borde:       #e5e7eb;
+
+  --texto-suave:         #0a192fb8;
+  --texto-claro:         #ffffffc7;
+
+  --fuente-texto:    'Barlow', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --fuente-titulos:  'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --fuente-marca:    'Rajdhani', 'Barlow Condensed', sans-serif;
+
+  --ancho-contenido: 1200px;
+  --alto-cabecera:   77px;
+  --radio:           12px;
+  --radio-pequeno:   8px;
+  --radio-boton:     10px;
+  --radio-pildora: 50px;
+  --margen-separador:10px;
+  --velocidad:       .25s;
+  --sombra-tarjeta:  0 8px 24px #0a192f0f;
+}
+
+/* 2. fuentes */
+
+@font-face {
+  font-family: 'Rajdhani';
+  src: url('../fonts/Rajdhani-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Barlow';
+  src: url('../fonts/Barlow-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Barlow';
+  src: url('../fonts/Barlow-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Barlow';
+  src: url('../fonts/Barlow-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Barlow';
+  src: url('../fonts/Barlow-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Barlow Condensed';
+  src: url('../fonts/BarlowCondensed-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 3. reset estilos base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente-texto);
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--azul-marino);
+  background-color: var(--gris-suave);
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-family: var(--fuente-titulos);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+p { margin: 0; }
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a { color: inherit; }
+
+img { max-width: 100%; }
+
+button, input, textarea, select {
+  font: inherit;
+  color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--azul-pizarra);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+/* 4. compartidos */
+
+.contenedor {
+  width: 100%;
+  max-width: var(--ancho-contenido);
+  margin-inline: auto;
+  padding-inline: clamp(20px, 5vw, 64px);
+}
+
+.seccion { padding-block: clamp(56px, 8vw, 96px); }
+.seccion-alterna {
+  background-color: var(--gris-fondo);
+  border-block: 1px solid var(--gris-claro);
+}
+
+.cabecera-seccion {
+  max-width: 640px;
+  margin-bottom: 40px;
+}
+.titulo-seccion {
+  font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+  color: var(--azul-marino);
+}
+.subtitulo {
+  margin-top: 10px;
+  font-size: 1.05rem;
+  color: var(--texto-suave);
+}
+
+.enlace-flecha {
+  display: inline-block;
+  padding-bottom: 2px;
+  font-weight: 600;
+  color: var(--azul-pizarra);
+  text-decoration: none;
+  border-bottom: 2px solid var(--gris-claro);
+}
+.enlace-flecha:hover { border-bottom-color: var(--azul-pizarra); }
+
+.boton {
+  display: inline-block;
+  padding: 12px 24px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  border: 2px solid transparent;
+  border-radius: var(--radio-boton);
+  transition: background-color var(--velocidad) ease,
+              color var(--velocidad) ease,
+              border-color var(--velocidad) ease;
+}
+.boton-claro {
+  background-color: var(--gris-claro);
+  color: var(--azul-marino);
+}
+.boton-claro:hover { background-color: var(--blanco); }
+
+.boton-solido {
+  color: var(--blanco);
+  background-color: var(--azul-marino);
+}
+.boton-solido:hover { background-color: var(--azul-pizarra); }
+
+.boton-borde {
+  color: var(--azul-marino);
+  border-color: var(--azul-marino);
+}
+.boton-borde:hover {
+  color: var(--blanco);
+  background-color: var(--azul-marino);
+}
+
+.btn-contorno {
+  color: var(--blanco);
+  border-color: rgba(255, 255, 255, 0.75);
+}
+.btn-contorno:hover { background-color: rgba(255, 255, 255, 0.12); }
+
+.saltar-contenido {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translateY(-150%);
+  z-index: 10;
+  padding: 12px 20px;
+  font-weight: 600;
+  color: var(--blanco);
+  text-decoration: none;
+  background-color: var(--azul-pizarra);
+  border-radius: 0  var(--radio-pequeno) 0;
+}
+.saltar-contenido:focus { transform: translateY(0); }
+
+.oculto-visual {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}

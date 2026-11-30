@@ -1,0 +1,339 @@
+/* inicio.css */
+
+/* 1. portada (hero) */
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: calc(100vh - var(--alto-cabecera));   
+  min-height: calc(100svh - var(--alto-cabecera));  
+  overflow: hidden;
+  color: var(--blanco);
+  background-color: var(--azul-marino);
+}
+
+.hero-fondo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.hero-imagen {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: hero-aparicion 18s infinite;
+}
+
+.hero-img1 { animation-delay: 0s; }
+.hero-img2 { animation-delay: 6s; }
+.hero-img3 { animation-delay: 12s; }
+
+@keyframes hero-aparicion {
+  0%   { opacity: 0; }
+  5%   { opacity: 1; }
+  33%  { opacity: 1; }
+  38%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(0deg,
+      var(--azul-marino) 0%,
+      rgba(10, 25, 47, 0) 28%),
+    linear-gradient(90deg,
+      var(--azul-marino) 0%,
+      rgba(10, 25, 47, 0.92) 32%,
+      rgba(10, 25, 47, 0.55) 62%,
+      rgba(10, 25, 47, 0.12) 100%);
+}
+
+.hero-contenido {
+  width: 100%;
+  padding-block: clamp(20px, 5vh, 80px);
+}
+.hero-texto { max-width: 700px; }
+
+.hero-titulo {
+  font-size: clamp(2rem, min(5vw, 8.5vh), 4.2rem);
+  letter-spacing: 0.005em;
+  color: var(--blanco);
+}
+.hero-destacado {
+  display: block;
+  color: var(--gris-claro);
+}
+.hero-parrafo {
+  max-width: 56 em;
+  margin-top: clamp(10px, 2vh, 18px);
+  font-size: clamp(0.95rem, 2.2vh, 1.1rem);
+  color: var(--texto-claro);
+}
+
+.hero-etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: clamp(12px, 2.5vh, 22px) 0;
+}
+.hero-etiqueta {
+  padding: 6px 16px;
+  font-size: 0.95rem;
+  color: var(--gris-claro);
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(209, 213, 219, 0.4);
+  border-radius: var(--radio-pildora);
+}
+
+.hero-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hero-boton {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid transparent;
+  border-radius: var(--radio-boton);
+}
+.hero-btn-solido {
+  color: var(--azul-marino);
+  background-color: var(--gris-claro);
+}
+.hero-btn-solido:hover { background-color: var(--blanco); }
+
+.hero-btn-contorno {
+  color: var(--blanco);
+  border-color: #d1d5dbb3;
+}
+.hero-btn-contorno:hover {
+  background-color: #ffffff14;
+  border-color: var(--blanco);
+}
+
+/* 2. beneficios */
+.beneficios {
+  background-color: var(--gris-fondo);
+  border-bottom: 1px solid var(--gris-claro);
+}
+.beneficios-lista {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding-block: 8px;
+}
+.beneficio {
+  padding: 24px 24px 24px 20px;
+  border-left: 4px solid var(--gris-claro);
+}
+.tit-benef {
+  font-size: 1.3rem;
+  color: var(--azul-marino);
+}
+.txt-benef {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  color: var(--texto-suave);
+}
+
+/* 3. catalogo categorias */
+.catalogo-lista {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.catalogo-enlace {
+  display: block;
+  height: 100%;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  background-color: var(--blanco);
+  border: 1px solid var(--gris-claro);
+  border-radius: var(--radio);
+}
+.catalogo-enlace:hover { border-color: var(--azul-pizarra); }
+
+.catalogo-imagen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  padding: 16px;
+  background-color: var(--gris-fondo);
+}
+.catalogo-imagen img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: content;
+  border-radius: var(--margen-separador);
+}
+
+.catalogo-nombre {
+  padding: 18px 20px 0;
+  font-size: 1.45rem;
+  color: var(--azul-marino);
+}
+.cat-desc {
+  padding: 6px 20px 22px;
+  font-size: 0.95rem;
+  color: var(--texto-suave);
+}
+
+.mas-seccion { margin-top: var(--margen-separador); }
+
+/* 4. productos destacados */
+.destacados { background-color: var(--gris-fondo); }
+.prods-rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+/* 5. servicios */
+.servicios-lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.servicio-tarjeta {
+  padding: 32px 28px;
+  background-color: var(--blanco);
+  border-top: 10px solid var(--azul-pizarra);
+  border-radius: var(--radio);
+  border-bottom:2px solid var(--gris-claro);
+  border-left:2px solid var(--gris-claro);
+  border-right:2px solid var(--gris-claro);
+}
+.serv-carpinteria { border-top-color: var(--azul-pizarra); }
+.serv-bicis  { border-top-color: var(--azul-petroleo); }
+.servicio-motos       { border-top-color: var(--azul-marino); }
+
+.servicio-titulo {
+  font-size: 1.7rem;
+  color: var(--azul-marino);
+}
+.servicio-texto {
+  margin: 12px 0 20px;
+  color: var(--texto-suave);
+}
+
+/* 6. nosotros */
+.nosotros {
+  color: var(--blanco);
+  background-color: var(--azul-petroleo);
+}
+.nosotros .titulo-seccion { color: var(--blanco); }
+
+.nos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 6vw, 80px);
+  align-items: center;
+}
+.nosotros-parrafo {
+  max-width: 56ch;
+  margin-top: 18px;
+  color: var(--texto-claro);
+}
+.nosotros-texto .enlace-flecha {
+  margin-top: 24px;
+  color: var(--blanco);
+  border-bottom-color: rgba(255, 255, 255, 0.4);
+}
+.nosotros-texto .enlace-flecha:hover { border-bottom-color: var(--blanco); }
+
+.valores-lista {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.valor {
+  padding: 22px 20px;
+  border: 1px solid rgba(209, 213, 219, 0.3);
+  border-radius: var(--radio);
+}
+.valor-titulo {
+  font-size: 1.35rem;
+  color: var(--blanco);
+}
+.valor-texto {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  color: var(--texto-claro);
+}
+
+/* 7. opinion del cliente */
+.opiniones-lista {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.opinion {
+  padding: 28px;
+  background-color: var(--blanco);
+  border: 1px solid var(--gris-claro);
+  border-radius: var(--radio);
+}
+.stars {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  color: var(--azul-pizarra);
+}
+.opinion-texto {
+  margin: 12px 0 18px;
+  padding: 0;
+  font-size: 1.02rem;
+}
+.opinion-autor {
+  font-weight: 600;
+  color: var(--azul-marino);
+}
+
+/* 8. responsivo */
+@media (max-width: 1024px) {
+  .catalogo-lista,
+  .beneficios-lista { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 860px) {
+  .nos-grid { grid-template-columns: 1fr; }
+  .servicios-lista,
+  .opiniones-lista { grid-template-columns: 1fr; }
+
+  .hero { align-items: flex-end; }
+  .hero::before {
+    background: linear-gradient(0deg,
+      var(--azul-marino) 0%,
+      rgba(10, 25, 47, 0.92) 45%,
+      rgba(10, 25, 47, 0.3) 100%);
+  }
+}
+
+@media (max-width: 560px) {
+  .catalogo-lista,
+  .valores-lista,
+  .beneficios-lista { grid-template-columns: 1fr; }
+  .prods-rejilla { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .prod-img { height: 150px; }
+  .hero-botones .hero-boton {
+    width: 100%;
+    text-align: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-imagen { animation: none; }
+  .hero-img1 { opacity: 1; }
+}
