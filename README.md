@@ -1,1 +1,0 @@
-proyecto impulsado por nuestra universidad para trayecto 1
