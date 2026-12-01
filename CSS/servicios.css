@@ -5,6 +5,13 @@
   background-color: var(--blanco);
   border-bottom: 1px solid var(--borde);
 }
+.pestanas-lista a:first-child {
+  word-spacing: 0.25em;
+}
+.pestanas-lista a:first-child:hover {
+  color: var(--azul-marino);
+  border-bottom: 3px solid transparent;
+}
 .pestanas-lista {
   display: flex;
   flex-wrap: wrap;
@@ -101,8 +108,8 @@
 .lista-verif li::before {
   content: "✓";
   position: absolute;
-  left: 0;
   font-weight: 700;
+  left: 0;
   color: var(--azul-pizarra);
 }
 

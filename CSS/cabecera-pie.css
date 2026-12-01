@@ -214,9 +214,10 @@
   font-weight: 700;
   line-height: 1;
   letter-spacing: 0.02em;
-  color: var(--blanco);
 }
-.pie-nombre-luis { color: var(--texto-claro); }
+
+.pie-ferre { color: var(--blanco); }
+.pie-luis { color: var(--texto-claro); }
 
 .pie-descripcion {
   max-width: 40ch;
