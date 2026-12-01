@@ -67,7 +67,6 @@
   font-weight: 700;
   color: var(--azul-marino);
   text-decoration: none;
-  white-space: nowrap;
   transition: color var(--velocidad);
 }
 
@@ -75,6 +74,10 @@
 .menu-item:focus-within > .menu-enlace,
 .pagina-actual > .menu-enlace {
   color: var(--azul-pizarra);
+}
+
+.tiene-submenu > .menu-enlace {
+  pointer-events: none;
 }
 
 .tiene-submenu > .menu-enlace::before {
@@ -142,7 +145,7 @@
   background-color: var(--azul-pizarra);
 }
 
-/* 4. menú móvil (checkbox + label, sin javascript) */
+/* 4. menú móvil (checkbox + label) */
 .interruptor-menu {
   position: absolute;
   width: 0;
@@ -183,8 +186,6 @@
 }
 .pie a { text-decoration: none; }
 .pie a:focus-visible {
-  outline: 2px solid var(--blanco);
-  outline-offset: 3px;
   border-radius: 4px;
 }
 
