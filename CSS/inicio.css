@@ -215,8 +215,6 @@
   border-right:2px solid var(--gris-claro);
 }
 .serv-carpinteria { border-top-color: var(--azul-pizarra); }
-.serv-bicis  { border-top-color: var(--azul-petroleo); }
-.servicio-motos       { border-top-color: var(--azul-marino); }
 
 .servicio-titulo {
   font-size: 1.7rem;
