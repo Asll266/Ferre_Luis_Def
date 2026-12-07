@@ -197,21 +197,38 @@
 
 .pie-cuadricula {
   display: grid;
-  grid-template-columns: 1.7fr 1fr 1fr 1.4fr;
-  gap: 40px;
-  padding-block: 56px;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 0 48px;
+  padding-block: 20px 0;
+}
+
+.pie-marca {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.pie-visitanos { margin-top: 20px; }
+
+.pie-nav { grid-column: 2 / 4; }
+
+.pie-columnas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 48px;
 }
 
 .pie-logo {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
 }
-.pie-logo img { display: block; }
+.pie-logo img { display: block; width: 40px; height: 40px; }
 
 .pie-nombre {
   font-family: var(--fuente-titulos);
-  font-size: 2rem;
+  font-size: 1.45rem;
   font-weight: 700;
   line-height: 1;
   letter-spacing: 0.02em;
@@ -227,15 +244,17 @@
 
 .pie-redes {
   display: flex;
-  gap: 10px;
-  margin-top: 22px;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding-bottom: 18px;
 }
 .pie-redes a {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
+  width: 32px;
+  height: 32px;
   background-color: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(209, 213, 219, 0.18);
   border-radius: 50%;
@@ -248,19 +267,23 @@
 .pie-redes img { display: block; }
 
 .pie-titulo {
-  margin-bottom: 16px;
+  margin-bottom: 8px;
   font-family: var(--fuente-titulos);
-  font-size: 1.35rem;
+  font-size: 1rem;
   font-weight: 700;
   line-height: 1.1;
   letter-spacing: 0.02em;
   color: var(--blanco);
 }
 
-.pie-enlaces li + li { margin-top: 4px; }
+.pie-enlaces { line-height: 1.45; }
+.pie-enlaces li + li { margin-top: 2px; }
 .pie-enlaces a {
-  display: inline-block;
-  padding: 4px 0;
+  display: block;
+  width: fit-content;
+  padding: 1px 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
   border-bottom: 1px solid transparent;
 }
 .pie-enlaces a:hover {
@@ -268,8 +291,12 @@
   border-bottom-color: var(--azul-pizarra);
 }
 
-.pie-contacto { font-style: normal; }
-.pie-contacto p + p { margin-top: 14px; }
+.pie-contacto {
+  font-style: normal;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.pie-contacto p + p { margin-top: 10px; }
 .pie-etiqueta {
   display: block;
   font-weight: 600;
@@ -282,8 +309,9 @@
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 8px 24px;
-  padding-block: 18px;
-  font-size: 0.92rem;
+  padding-block: 5px;
+  font-size: 0.85rem;
+  line-height: 1.3;
 }
 
 /* 6. responsive */
@@ -356,16 +384,20 @@
 
 @media (max-width: 960px) {
   .pie-cuadricula {
-    grid-template-columns: 1fr 1fr;
-    padding-block: 44px;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-block: 18px;
   }
-  .pie-marca { grid-column: 1 / -1; }
+  .pie-nav { grid-column: auto; }
+  .pie-columnas { gap: 0 32px; }
+  .pie-enlaces a { padding: 3px 0; font-size: 0.92rem; }
 }
 
 @media (max-width: 560px) {
   .pie-cuadricula {
-    grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 24px;
+    padding-block: 16px;
   }
+  .pie-columnas { gap: 0 20px; }
   .pie-inf-interior { flex-direction: column; }
 }

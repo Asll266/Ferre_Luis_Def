@@ -5,19 +5,29 @@
   justify-items: center;
 }
 .contenedor-ayuda {
-  margin: 44px 4vw 4vw;
+  display: flex;
+  margin: 0;
 }
 .boton-claro-ayuda {
   background-color: var(--gris-claro);
   color: var(--azul-marino);
-  margin: 4vw 0px 0px;
+  margin-top: auto;
+  align-self: flex-start;
 }
 .grid-tarjetas-ayuda {
   display: grid;
-  grid-template-columns:repeat(2, minmax(0, 1fr));
-  gap: 0px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 32px);
+  width: 100%;
+  max-width: var(--ancho-contenido);
+  margin: clamp(28px, 4vw, 44px) auto 0;
+  padding-inline: clamp(20px, 5vw, 64px);
 }
 .ayuda-tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
   padding: clamp(28px, 4vw, 44px);
   color: var(--blanco);
   border-radius: var(--radio);
@@ -29,28 +39,16 @@
 }
 .ayuda-tarjeta p {
   max-width: 46ch;
-  margin-top: 12px;
   font-size: 1.05rem;
   color: var(--texto-claro);
 }
 .no-raya {
+  display: flex;
+  width: 100%;
   text-decoration: none;
 }
-/*medias para el grid.
-quiero que esto se active en resolucion de laptop o macbook que se ve feo... Perdon.
-@media (max-width: 1440px) {
-  .contenedor-ayuda {
-    margin: 44px 12vw 12vw;
-  }
-  .grid-tarjetas-ayuda {
-  gap: 0px;
-  }
-}*/
 @media (max-width: 560px) {
   .grid-tarjetas-ayuda {
     grid-template-columns: 1fr;
-  }
-  .contenedor-ayuda {
-    margin: 4vw 4vw 4vw;
   }
 }
