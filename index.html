@@ -7,6 +7,9 @@
 
   <link rel="icon" href="IMG/compartidas/favicons/favicon.ico">
 
+  <link rel="preload" href="fonts/Barlow-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Rajdhani-Bold.woff2" as="font" type="font/woff2" crossorigin>
+
   <link rel="stylesheet" href="CSS/base.css">
   <link rel="stylesheet" href="CSS/cabecera-pie.css">
   <link rel="stylesheet" href="CSS/componentes.css">
@@ -21,7 +24,7 @@
   <header class="cabecera">
     <div class="cab-interior">
       <a href="index.html" class="marca">
-        <img class="marca-logo" src="IMG/compartidas/marca/logo.svg" alt="Logo Ferre Luis">
+        <img class="marca-logo" src="IMG/compartidas/marca/logo.svg" alt="Logo Ferre Luis" decoding="async">
         <span class="marca-nombre">
           <span class="marca-ferre">Ferre</span><span class="marca-luis">Luis</span>
         </span>
@@ -80,9 +83,9 @@
     <section class="hero" id="inicio">
 
       <div class="hero-fondo" aria-hidden="true">
-        <img class="hero-imagen hero-img1" src="IMG/inicio/banners/banner_inicio_01.jpg" alt="">
-        <img class="hero-imagen hero-img2" src="IMG/inicio/banners/banner_inicio_02.jpg" alt="">
-        <img class="hero-imagen hero-img3" src="IMG/inicio/banners/banner_inicio_03.jpg" alt="">
+        <img class="hero-imagen hero-img1" src="IMG/inicio/banners/banner_inicio_01.webp" srcset="IMG/inicio/banners/banner_inicio_01-800.webp 800w, IMG/inicio/banners/banner_inicio_01-1280.webp 1280w, IMG/inicio/banners/banner_inicio_01.webp 1920w" sizes="100vw" alt="" decoding="async" fetchpriority="high">
+        <img class="hero-imagen hero-img2" src="IMG/inicio/banners/banner_inicio_02.webp" srcset="IMG/inicio/banners/banner_inicio_02-800.webp 800w, IMG/inicio/banners/banner_inicio_02-1280.webp 1280w, IMG/inicio/banners/banner_inicio_02.webp 1920w" sizes="100vw" alt="" decoding="async" fetchpriority="low">
+        <img class="hero-imagen hero-img3" src="IMG/inicio/banners/banner_inicio_03.webp" srcset="IMG/inicio/banners/banner_inicio_03-800.webp 800w, IMG/inicio/banners/banner_inicio_03-1280.webp 1280w, IMG/inicio/banners/banner_inicio_03.webp 1920w" sizes="100vw" alt="" decoding="async" fetchpriority="low">
       </div>
 
       <div class="contenedor hero-contenido">
@@ -157,7 +160,7 @@
           <li>
             <a class="catalogo-enlace" href="catalogo.html">
               <div class="catalogo-imagen">
-                <img src="IMG/inicio/tarjetas/herramientas_manuales.png" alt="">
+                <img src="IMG/inicio/tarjetas/herramientas_manuales.webp" alt="" loading="lazy" decoding="async">
               </div>
               <h3 class="catalogo-nombre">Herramientas manuales</h3>
               <p class="cat-desc">Martillos, alicates, llaves, destornilladores y medición.</p>
@@ -166,7 +169,7 @@
           <li>
             <a class="catalogo-enlace" href="catalogo.html">
               <div class="catalogo-imagen">
-                <img src="IMG/inicio/tarjetas/maquinaria_electrica.png" alt="">
+                <img src="IMG/inicio/tarjetas/maquinaria_electrica.webp" alt="" loading="lazy" decoding="async">
               </div>
               <h3 class="catalogo-nombre">Maquinaria eléctrica</h3>
               <p class="cat-desc">Taladros, sierras, esmeriles, lijadoras y compresores.</p>
@@ -175,7 +178,7 @@
           <li>
             <a class="catalogo-enlace" href="catalogo.html">
               <div class="catalogo-imagen">
-                <img src="IMG/inicio/tarjetas/materiales_madera.png" alt="">
+                <img src="IMG/inicio/tarjetas/materiales_madera.webp" alt="" loading="lazy" decoding="async">
               </div>
               <h3 class="catalogo-nombre">Materiales de madera</h3>
               <p class="cat-desc">Tablas, listones, MDF, láminas y herrajes para carpintería.</p>
@@ -184,7 +187,7 @@
           <li>
             <a class="catalogo-enlace" href="catalogo.html">
               <div class="catalogo-imagen">
-                <img src="IMG/inicio/tarjetas/repuestos_motos.png" alt="">
+                <img src="IMG/inicio/tarjetas/repuestos_motos.webp" alt="" loading="lazy" decoding="async">
               </div>
               <h3 class="catalogo-nombre">Repuestos de motos y bicicletas</h3>
               <p class="cat-desc">Cadenas, frenos, cubiertas, cámaras, filtros y lubricantes.</p>
@@ -212,7 +215,7 @@
             <a class="prod-cuerpo" href="productos/producto%20(10).html">
               <div class="prod-img">
                 <span class="prod-etiqueta">OFERTA</span>
-                <img src="IMG/compartidas/tarjetas/CauchoMoto.png" alt="Motocicleta">
+                <img src="IMG/compartidas/tarjetas/CauchoMoto.webp" alt="Motocicleta" loading="lazy" decoding="async">
               </div>
               <div class="prod-info">
                 <span class="prod-cat">MOTOS</span>
@@ -225,7 +228,7 @@
           <li class="tarjeta-producto">
             <a class="prod-cuerpo" href="productos/producto%20(2).html">
               <div class="prod-img">
-                <img src="IMG/compartidas/tarjetas/KitParches.png" alt="Repuesto de bicicleta">
+                <img src="IMG/compartidas/tarjetas/KitParches.webp" alt="Repuesto de bicicleta" loading="lazy" decoding="async">
               </div>
               <div class="prod-info">
                 <span class="prod-cat">BICICLETAS</span>
@@ -239,7 +242,7 @@
             <a class="prod-cuerpo" href="productos/producto%20(9).html">
               <div class="prod-img">
                 <span class="prod-etiqueta">OFERTA</span>
-                <img src="IMG/compartidas/tarjetas/CandadoCisa.jpg" alt="Candado">
+                <img src="IMG/compartidas/tarjetas/CandadoCisa.webp" alt="Candado" loading="lazy" decoding="async">
               </div>
               <div class="prod-info">
                 <span class="prod-cat">SEGURIDAD</span>
@@ -252,7 +255,7 @@
           <li class="tarjeta-producto">
             <a class="prod-cuerpo" href="productos/producto%20(6).html">
               <div class="prod-img">
-                <img src="IMG/compartidas/tarjetas/KitTaller.png" alt="Kit de taller">
+                <img src="IMG/compartidas/tarjetas/KitTaller.webp" alt="Kit de taller" loading="lazy" decoding="async">
               </div>
               <div class="prod-info">
                 <span class="prod-cat">HERRAMIENTAS</span>
@@ -265,7 +268,7 @@
           <li class="tarjeta-producto">
             <a class="prod-cuerpo" href="productos/producto%20(1).html">
               <div class="prod-img">
-                <img src="IMG/compartidas/tarjetas/cautin.jpg" alt="Cautín">
+                <img src="IMG/compartidas/tarjetas/cautin.webp" alt="Cautín" loading="lazy" decoding="async">
               </div>
               <div class="prod-info">
                 <span class="prod-cat">SOLDADURA</span>
@@ -278,7 +281,7 @@
           <li class="tarjeta-producto">
             <a class="prod-cuerpo" href="productos/producto%20(7).html">
               <div class="prod-img">
-                <img src="IMG/compartidas/tarjetas/bici_montaniera.png" alt="Bicicleta de montaña">
+                <img src="IMG/compartidas/tarjetas/bici_montaniera.webp" alt="Bicicleta de montaña" loading="lazy" decoding="async">
               </div>
               <div class="prod-info">
                 <span class="prod-cat">BICICLETAS</span>
@@ -293,7 +296,7 @@
               <div class="prod-img">
 
                 <span class="prod-etiqueta">OFERTA</span>
-                <img src="IMG/compartidas/tarjetas/CadenaAcero.png" alt="Cadena de acero">
+                <img src="IMG/compartidas/tarjetas/CadenaAcero.webp" alt="Cadena de acero" loading="lazy" decoding="async">
               </div>
               <div class="prod-info">
                 <span class="prod-cat">FERRETERÍA</span>
@@ -306,7 +309,7 @@
           <li class="tarjeta-producto">
             <a class="prod-cuerpo" href="productos/producto%20(5).html">
               <div class="prod-img">
-                <img src="IMG/compartidas/tarjetas/Pintura_Azul.jpg" alt="Pintura ecológica azul Pacífico">
+                <img src="IMG/compartidas/tarjetas/Pintura_Azul.webp" alt="Pintura ecológica azul Pacífico" loading="lazy" decoding="async">
               </div>
               <div class="prod-info">
                 <span class="prod-cat">PINTURAS</span>
@@ -424,7 +427,7 @@
 
           <div class="pie-marca">
             <a class="pie-logo" href="index.html">
-              <img src="IMG/compartidas/marca/Logo_footer.svg" alt="" width="56" height="56">
+              <img src="IMG/compartidas/marca/Logo_footer.svg" alt="" width="56" height="56" loading="lazy" decoding="async">
               <span class="pie-nombre"><span class="pie-ferre">Ferre</span><span class="pie-luis">Luis</span></span>
             </a>
 
@@ -471,9 +474,9 @@
           <div class="pie-siguenos">
             <h2 class="pie-titulo">Síguenos</h2>
             <ul class="pie-redes">
-              <li><a href="#" aria-label="Facebook"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18"></a></li>
-              <li><a href="#" aria-label="Instagram"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18"></a></li>
-              <li><a href="https://wa.me/584127614080" target="_blank" rel="noopener" aria-label="WhatsApp de Ferre Luis"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18"></a></li>
+              <li><a href="#" aria-label="Facebook"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+              <li><a href="#" aria-label="Instagram"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+              <li><a href="https://wa.me/584127614080" target="_blank" rel="noopener" aria-label="WhatsApp de Ferre Luis"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
             </ul>
           </div>
 

@@ -7,6 +7,9 @@
 
   <link rel="icon" href="IMG/compartidas/favicons/favicon.ico">
 
+  <link rel="preload" href="fonts/Barlow-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Rajdhani-Bold.woff2" as="font" type="font/woff2" crossorigin>
+
   <link rel="stylesheet" href="CSS/base.css">
   <link rel="stylesheet" href="CSS/cabecera-pie.css">
   <link rel="stylesheet" href="CSS/componentes.css">
@@ -22,7 +25,7 @@
     <div class="cab-interior">
 
       <a href="index.html" class="marca">
-        <img class="marca-logo" src="IMG/compartidas/marca/logo.svg" alt="Logo Ferre Luis">
+        <img class="marca-logo" src="IMG/compartidas/marca/logo.svg" alt="Logo Ferre Luis" decoding="async">
         <span class="marca-nombre">
           <span class="marca-ferre">Ferre</span><span class="marca-luis">Luis</span>
         </span>
@@ -80,7 +83,7 @@
 
     <!-- 1. portada interior -->
     <section class="portada portada-corta portada-equipo">
-      <img class="portada-imagen" src="IMG/nosotros/presentacion.jpg" alt="banner_empresa">
+      <img class="portada-imagen" src="IMG/nosotros/presentacion.webp" alt="banner_empresa" decoding="async" fetchpriority="high">
       <div class="contenedor portada-cont">
         <p class="migas"><a href="index.html">Inicio</a><span aria-hidden="true">/</span>Acerca de<span aria-hidden="true">/</span>Nosotros</p>
         <h1 class="titulo-pagina tit-pagina-ancho">Conoce a Ferre Luis</h1>
@@ -176,7 +179,7 @@
         <ul class="equipo-lista">
           <li class="equipo-tarjeta">
             <div class="equipo-foto">
-              <img class="es-marcador" src="IMG/compartidas/iconos/account_circle_.svg" alt="Foto de integrante 1 del equipo">
+              <img class="es-marcador" src="IMG/compartidas/iconos/account_circle_.svg" alt="Foto de integrante 1 del equipo" loading="lazy" decoding="async">
             </div>
             <div class="equipo-cuerpo">
               <h3 class="equipo-nombre">Jorge Luis</h3>
@@ -186,7 +189,7 @@
           </li>
           <li class="equipo-tarjeta">
             <div class="equipo-foto">
-              <img class="es-marcador" src="IMG/compartidas/iconos/account_circle_.svg" alt="Foto de integrante 2 del equipo">
+              <img class="es-marcador" src="IMG/compartidas/iconos/account_circle_.svg" alt="Foto de integrante 2 del equipo" loading="lazy" decoding="async">
             </div>
             <div class="equipo-cuerpo">
               <h3 class="equipo-nombre">Zuleima Loyo</h3>
@@ -196,7 +199,7 @@
           </li>
           <li class="equipo-tarjeta">
             <div class="equipo-foto">
-              <img class="es-marcador" src="IMG/compartidas/iconos/account_circle_.svg" alt="Foto de integrante 3 del equipo">
+              <img class="es-marcador" src="IMG/compartidas/iconos/account_circle_.svg" alt="Foto de integrante 3 del equipo" loading="lazy" decoding="async">
             </div>
             <div class="equipo-cuerpo">
               <h3 class="equipo-nombre">Anthony Luis</h3>
@@ -206,7 +209,7 @@
           </li>
           <li class="equipo-tarjeta">
             <div class="equipo-foto">
-              <img class="es-marcador" src="IMG/compartidas/iconos/account_circle_.svg" alt="Foto de integrante 4 del equipo">
+              <img class="es-marcador" src="IMG/compartidas/iconos/account_circle_.svg" alt="Foto de integrante 4 del equipo" loading="lazy" decoding="async">
             </div>
             <div class="equipo-cuerpo">
               <h3 class="equipo-nombre">Juana Ramirez</h3>
@@ -236,7 +239,7 @@
 
           <div class="pie-marca">
             <a class="pie-logo" href="index.html">
-              <img src="IMG/compartidas/marca/Logo_footer.svg" alt="" width="56" height="56">
+              <img src="IMG/compartidas/marca/Logo_footer.svg" alt="" width="56" height="56" loading="lazy" decoding="async">
               <span class="pie-nombre"><span class="pie-ferre">Ferre</span><span class="pie-luis">Luis</span></span>
             </a>
 
@@ -283,9 +286,9 @@
           <div class="pie-siguenos">
             <h2 class="pie-titulo">Síguenos</h2>
             <ul class="pie-redes">
-              <li><a href="#" aria-label="Facebook"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18"></a></li>
-              <li><a href="#" aria-label="Instagram"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18"></a></li>
-              <li><a href="https://wa.me/584127614080" target="_blank" rel="noopener" aria-label="WhatsApp de Ferre Luis"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18"></a></li>
+              <li><a href="#" aria-label="Facebook"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+              <li><a href="#" aria-label="Instagram"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+              <li><a href="https://wa.me/584127614080" target="_blank" rel="noopener" aria-label="WhatsApp de Ferre Luis"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
             </ul>
           </div>
 

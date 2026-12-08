@@ -7,6 +7,9 @@
 
   <link rel="icon" href="IMG/compartidas/favicons/favicon.ico">
 
+  <link rel="preload" href="fonts/Barlow-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Rajdhani-Bold.woff2" as="font" type="font/woff2" crossorigin>
+
   <link rel="stylesheet" href="CSS/base.css">
   <link rel="stylesheet" href="CSS/cabecera-pie.css">
   <link rel="stylesheet" href="CSS/componentes.css">
@@ -22,7 +25,7 @@
     <div class="cab-interior">
 
       <a href="index.html" class="marca">
-        <img class="marca-logo" src="IMG/compartidas/marca/logo.svg" alt="Logo Ferre Luis">
+        <img class="marca-logo" src="IMG/compartidas/marca/logo.svg" alt="Logo Ferre Luis" decoding="async">
         <span class="marca-nombre">
           <span class="marca-ferre">Ferre</span><span class="marca-luis">Luis</span>
         </span>
@@ -80,7 +83,7 @@
 
     <!-- 1. portada interior -->
     <section class="portada portada-corta portada-equipo">
-      <img class="portada-imagen" src="IMG/desarrolladores/presentacion.jpg" alt="banner_desarrolladores">
+      <img class="portada-imagen" src="IMG/desarrolladores/presentacion.webp" alt="banner_desarrolladores" decoding="async" fetchpriority="high">
       <div class="contenedor portada-cont">
         <p class="migas"><a href="index.html">Inicio</a><span aria-hidden="true">/</span>Acerca de<span aria-hidden="true">/</span>Desarrolladores</p>
         <h1 class="titulo-pagina tit-pagina-ancho">Conoce al equipo de desarrollo</h1>
@@ -107,64 +110,64 @@
 
           <li class="equipo-tarjeta">
             <div class="equipo-foto">
-              <img src="IMG/desarrolladores/anthonella-luis.jpg" alt="Foto de Anthonella Luis">
+              <img src="IMG/desarrolladores/anthonella-luis.webp" alt="Foto de Anthonella Luis" decoding="async">
             </div>
             <div class="equipo-cuerpo">
               <h3 class="equipo-nombre">Anthonella Luis</h3>
               <p class="equipo-cargo">Líder de Proyecto</p>
               <p class="equipo-desc">Coordina el avance del prototipo y define la estructura y el estilo de las secciones del sitio.</p>
               <ul class="equipo-redes">
-                <li><a href="#" aria-label="Facebook de Anthonella Luis"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18"></a></li>
-                <li><a href="#" aria-label="Instagram de Anthonella Luis"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18"></a></li>
-                <li><a href="https://wa.me/584120422942?text=Hola%20Anthonella%2C%20vengo%20de%20la%20p%C3%A1gina%20de%20Ferre%20Luis" target="_blank" rel="noopener" aria-label="WhatsApp de Anthonella Luis"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18"></a></li>
+                <li><a href="#" aria-label="Facebook de Anthonella Luis"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+                <li><a href="#" aria-label="Instagram de Anthonella Luis"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+                <li><a href="https://wa.me/584120422942?text=Hola%20Anthonella%2C%20vengo%20de%20la%20p%C3%A1gina%20de%20Ferre%20Luis" target="_blank" rel="noopener" aria-label="WhatsApp de Anthonella Luis"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
               </ul>
             </div>
           </li>
 
           <li class="equipo-tarjeta">
             <div class="equipo-foto">
-              <img src="IMG/desarrolladores/gabriel-castillo.jpg" alt="Foto de Gabriel Castillo">
+              <img src="IMG/desarrolladores/gabriel-castillo.webp" alt="Foto de Gabriel Castillo" decoding="async">
             </div>
             <div class="equipo-cuerpo">
               <h3 class="equipo-nombre">Gabriel Castillo</h3>
               <p class="equipo-cargo">Documentación y desarrollo</p>
               <p class="equipo-desc">Diseñó la identidad visual, la paleta de colores y los iconos que acompañan cada página.</p>
               <ul class="equipo-redes">
-                <li><a href="#" aria-label="Facebook de Gabriel Castillo"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18"></a></li>
-                <li><a href="#" aria-label="Instagram de Gabriel Castillo"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18"></a></li>
-                <li><a href="#" aria-label="WhatsApp de Gabriel Castillo"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18"></a></li>
+                <li><a href="#" aria-label="Facebook de Gabriel Castillo"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+                <li><a href="#" aria-label="Instagram de Gabriel Castillo"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+                <li><a href="#" aria-label="WhatsApp de Gabriel Castillo"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
               </ul>
             </div>
           </li>
 
           <li class="equipo-tarjeta">
             <div class="equipo-foto">
-              <img src="IMG/desarrolladores/freily-torrealba.jpg" alt="Foto de Freily Torrealba">
+              <img src="IMG/desarrolladores/freily-torrealba.webp" alt="Foto de Freily Torrealba" decoding="async">
             </div>
             <div class="equipo-cuerpo">
               <h3 class="equipo-nombre">Freily Torrealba</h3>
               <p class="equipo-cargo">Documentación y desarrollo</p>
               <p class="equipo-desc">Maquetó las páginas en HTML y CSS manteniendo el estilo de la marca en cada sección.</p>
               <ul class="equipo-redes">
-                <li><a href="#" aria-label="Facebook de Freily Torrealba"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18"></a></li>
-                <li><a href="#" aria-label="Instagram de Freily Torrealba"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18"></a></li>
-                <li><a href="#" aria-label="WhatsApp de Freily Torrealba"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18"></a></li>
+                <li><a href="#" aria-label="Facebook de Freily Torrealba"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+                <li><a href="#" aria-label="Instagram de Freily Torrealba"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+                <li><a href="#" aria-label="WhatsApp de Freily Torrealba"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
               </ul>
             </div>
           </li>
 
           <li class="equipo-tarjeta">
             <div class="equipo-foto">
-              <img src="IMG/desarrolladores/fermari-gutierrez.jpg" alt="Foto de Fermari Gutierrez">
+              <img src="IMG/desarrolladores/fermari-gutierrez.webp" alt="Foto de Fermari Gutierrez" decoding="async">
             </div>
             <div class="equipo-cuerpo">
               <h3 class="equipo-nombre">Fermari Gutierrez</h3>
               <p class="equipo-cargo">Documentación y desarrollo</p>
               <p class="equipo-desc">Revisó el contenido, verificó los enlaces y documentó el prototipo completo.</p>
               <ul class="equipo-redes">
-                <li><a href="#" aria-label="Facebook de Fermari Gutierrez"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18"></a></li>
-                <li><a href="#" aria-label="Instagram de Fermari Gutierrez"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18"></a></li>
-                <li><a href="#" aria-label="WhatsApp de Fermari Gutierrez"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18"></a></li>
+                <li><a href="#" aria-label="Facebook de Fermari Gutierrez"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+                <li><a href="#" aria-label="Instagram de Fermari Gutierrez"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+                <li><a href="#" aria-label="WhatsApp de Fermari Gutierrez"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
               </ul>
             </div>
           </li>
@@ -210,7 +213,7 @@
 
           <div class="pie-marca">
             <a class="pie-logo" href="index.html">
-              <img src="IMG/compartidas/marca/Logo_footer.svg" alt="" width="56" height="56">
+              <img src="IMG/compartidas/marca/Logo_footer.svg" alt="" width="56" height="56" loading="lazy" decoding="async">
               <span class="pie-nombre"><span class="pie-ferre">Ferre</span><span class="pie-luis">Luis</span></span>
             </a>
 
@@ -257,9 +260,9 @@
           <div class="pie-siguenos">
             <h2 class="pie-titulo">Síguenos</h2>
             <ul class="pie-redes">
-              <li><a href="#" aria-label="Facebook"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18"></a></li>
-              <li><a href="#" aria-label="Instagram"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18"></a></li>
-              <li><a href="https://wa.me/584127614080" target="_blank" rel="noopener" aria-label="WhatsApp de Ferre Luis"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18"></a></li>
+              <li><a href="#" aria-label="Facebook"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+              <li><a href="#" aria-label="Instagram"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
+              <li><a href="https://wa.me/584127614080" target="_blank" rel="noopener" aria-label="WhatsApp de Ferre Luis"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18" loading="lazy" decoding="async"></a></li>
             </ul>
           </div>
 
