@@ -64,6 +64,11 @@
   gap: 20px;
 }
 
+.rej-servicios--cinco {
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 30px;
+}
+
 .tarjeta-servicio {
   overflow: hidden;
   background-color: var(--blanco);
@@ -79,11 +84,15 @@
   background-color: var(--gris-claro);
 }
 .serv-cuerpo { padding: 20px; }
-.serv-titulo { font-size: 1.45rem; }
+.serv-titulo {
+  font-size: 1.45rem;
+  overflow-wrap: break-word;
+}
 .serv-texto {
   margin-top: 9px;
   font-size: 0.95rem;
   color: var(--texto-suave);
+  overflow-wrap: break-word;
 }
 
 /* 4. detalle + panel de cita */

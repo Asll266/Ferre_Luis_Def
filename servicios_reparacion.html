@@ -1,0 +1,415 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reparaciones del hogar: asesoría técnica, reparaciones, mantenimiento preventivo y correctivo de electrodomésticos.">
+
+  <link rel="icon" href="IMG/compartidas/favicons/favicon.ico">
+
+  <link rel="stylesheet" href="CSS/base.css">
+  <link rel="stylesheet" href="CSS/cabecera-pie.css">
+  <link rel="stylesheet" href="CSS/componentes.css">
+  <link rel="stylesheet" href="CSS/servicios.css">
+
+  <title>Reparaciones del Hogar | Ferre Luis</title>
+</head>
+<body>
+
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+  <!-- cabecera -->
+  <header class="cabecera">
+    <div class="cab-interior">
+
+      <a href="index.html" class="marca">
+        <img class="marca-logo" src="IMG/compartidas/marca/logo.svg" alt="Logo Ferre Luis">
+        <span class="marca-nombre">
+          <span class="marca-ferre">Ferre</span><span class="marca-luis">Luis</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="interruptor-menu" class="interruptor-menu">
+      <label for="interruptor-menu" class="boton-menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="menu-principal" aria-label="Menú principal">
+        <ul class="menu-lista">
+
+          <li class="menu-item">
+            <a class="menu-enlace" href="index.html">Inicio</a>
+          </li>
+
+          <li class="menu-item">
+            <a class="menu-enlace" href="catalogo.html">Catálogo</a>
+          </li>
+
+          <li class="menu-item tiene-submenu pagina-actual">
+            <a class="menu-enlace" href="servicios_fabricacion.html">Servicios</a>
+            <ul class="submenu">
+              <li><a class="submenu-enlace" href="servicios_fabricacion.html">Fabricación</a></li>
+              <li><a class="submenu-enlace" href="servicios_reparacion.html">Reparación</a></li>
+              <li><a class="submenu-enlace" href="servicios_decoracion.html">Decoración</a></li>
+            </ul>
+          </li>
+
+          <li class="menu-item tiene-submenu">
+            <a class="menu-enlace" href="nosotros.html">Acerca de</a>
+            <ul class="submenu">
+              <li><a class="submenu-enlace" href="desarrolladores.html">Desarrolladores</a></li>
+              <li><a class="submenu-enlace" href="nosotros.html">Nosotros</a></li>
+              <li><a class="submenu-enlace" href="ubicacion.html">Ubicación</a></li>
+            </ul>
+          </li>
+
+          <li class="menu-item">
+            <a class="menu-enlace" href="contacto.html">Contacto</a>
+          </li>
+
+          <li class="menu-item">
+            <a class="menu-enlace" href="ayuda.html">Ayuda</a>
+          </li>
+
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- 1. portada interior -->
+    <section class="portada">
+      <img class="portada-imagen" src="IMG/servicios_reparacion/home_repairs.jpg" alt="">
+      <div class="contenedor portada-cont">
+        <p class="migas"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><a href="servicios_fabricacion.html">Servicios</a><span aria-hidden="true">/</span>Reparación</p>
+        <h1 class="titulo-pagina">Reparaciones del hogar</h1>
+        <p class="entradilla">Restauramos tu casa y la equipamos desde adentro. Mantenimiento, reparaciones y diagnóstico, con hora y presupuesto acordados antes de empezar.</p>
+        <div class="acciones-pagina">
+          <a class="boton boton-claro" href="contacto.html">Agendar una visita</a>
+          <a class="boton btn-contorno" href="#que-hacemos">Ver qué hacemos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. pestañas entre servicios -->
+    <nav class="pestanas" aria-label="Servicios">
+      <ul class="contenedor pestanas-lista">
+        <li><a href="#que-hacemos">Nuestros servicios</a></li>
+        <li><a href="#que-hacemos"> > </a></li>
+        <li><a href="servicios_fabricacion.html">Fabricación</a></li>
+        <li><a href="servicios_reparacion.html" aria-current="page">Reparación</a></li>
+        <li><a href="servicios_decoracion.html">Decoración</a></li>
+      </ul>
+    </nav>
+
+    <!-- 3. datos rápidos -->
+    <section class="datos-servicio" aria-label="Por qué elegirnos">
+      <ul class="contenedor datos-serv-lista">
+        <li class="dato-servicio">
+          <h2 class="dato-serv-tit">Revisión completa</h2>
+          <p class="dato-serv-txt">Grifos, tuberías, paredes y iluminación en una sola puesta a punto.</p>
+        </li>
+        <li class="dato-servicio">
+          <h2 class="dato-serv-tit">Bricolaje en tienda</h2>
+          <p class="dato-serv-txt">Todo tipo de artículos para renovar tu hogar disponibles en nuestro catálogo.</p>
+        </li>
+        <li class="dato-servicio">
+          <h2 class="dato-serv-tit">Asesorías de interés</h2>
+          <p class="dato-serv-txt">Te orientamos para que tu mismo conozcas y puedas solucionar problemas caseros.</p>
+        </li>
+        <li class="dato-servicio">
+          <h2 class="dato-serv-tit">Hora y presupuesto</h2>
+          <p class="dato-serv-txt">Agenda con nosotros y conoce el costo antes de reparar.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. lo que hacemos -->
+    <section class="seccion" id="que-hacemos">
+      <div class="contenedor">
+
+        <div class="cabecera-seccion">
+          <h2 class="titulo-seccion">Lo que hacemos</h2>
+          <p class="subtitulo">Para una mejor calidad de vida y experiencia en tu zona de cónfort.</p>
+        </div>
+
+        <ul class="rej-servicios rej-servicios--cinco">
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_reparacion/home_service01.jpg" alt="Herramientas de bricolaje">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Refacción de fugas y atascos</h3>
+              <p class="serv-texto">Detectamos y corregimos escapes de agua en tuberías para mantener seguro tu hogar.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_reparacion/home_service02.jpg" alt="Herramientas de bricolaje">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Destape y limpieza de tuberías</h3>
+              <p class="serv-texto">Eliminamos obstrucciones dentro de los desagües y cañerías, para que el agua vuelva a circular con normalidad.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_reparacion/home_service03.jpg" alt="Herramientas de bricolaje">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Arreglo de tomacorrientes e interruptores</h3>
+              <p class="serv-texto">Reemplazamos los enchufes de pared y los apagadores de luz de tu vivienda por uno que operen de manera continua, sin contratiempos.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_reparacion/home_service04.jpg" alt="Herramientas de bricolaje">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Solución de fallas en iluminación</h3>
+              <p class="serv-texto">Diagnósticamos y corregimos aquellos problemas que impiden que tus luces funcionen correctamente.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_reparacion/home_service05.jpg" alt="Herramientas de bricolaje">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Sellado y reparación de grietas</h3>
+              <p class="serv-texto">Limpiamos y rellenamos aberturas para proteger paredes, techos o pisos y devolverles un acabado único.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_reparacion/home_service06.jpg" alt="Herramientas de bricolaje">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Impermeabilización y control de humedad</h3>
+              <p class="serv-texto">Protegemos tu vivienda de que se filtre el agua creando una barrera física que detenga la humedad.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_reparacion/home_service07.jpg" alt="Herramientas de bricolaje">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Mantenimiento correctivo de electrodomésticos</h3>
+              <p class="serv-texto">Cuidamos, revisamos y arreglamos los aparatos electrónicos que tanto te acompañan en tu día a día.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_reparacion/home_service08.jpg" alt="Herramientas de bricolaje">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Detección de fugas y fallas ocultas</h3>
+              <p class="serv-texto">Identificamos y ubicamos con precisión problemas que no se ven a simple vista.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_reparacion/home_service09.jpg" alt="Herramientas de bricolaje">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Inspección técnica general de la vivienda</h3>
+              <p class="serv-texto">Disponemos de un equipo profesional y completo para revisar el estado físico de tu casa y detectar fallas que se puedan reparar.</p>
+            </div>
+          </li>
+          <li class="tarjeta-servicio">
+            <img class="serv-img" src="IMG/servicios_reparacion/home_service10.jpg" alt="Herramientas de bricolaje">
+            <div class="serv-cuerpo">
+              <h3 class="serv-titulo">Planes de mantenimiento preventivo</h3>
+              <p class="serv-texto">Organizamos revisiones, limpiezas y arreglos pequeños cada cierto tiempo para cuidarte de daños mayores.</p>
+            </div>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <!-- 5. puesta a punto + panel de cita -->
+    <section class="seccion seccion-alterna">
+      <div class="contenedor detalle-servicio">
+
+        <div>
+          <h2 class="titulo-seccion">Qué revisamos en una puesta a punto</h2>
+          <p class="subtitulo">Un repaso completo para que vivas seguro y cómodo en tu hogar.</p>
+          <ul class="lista-verif">
+            <li>Grifos y tuberías</li>
+            <li>Sistemas de iluminación</li>
+            <li>Grietas en paredes y posibles fugas</li>
+            <li>Fallas en electrodomésticos</li>
+            <li>Control de humedad</li>
+            <li>Planes de mantenimiento</li>
+          </ul>
+        </div>
+
+        <aside class="panel-servicio">
+          <h2 class="panel-serv-tit">Agenda tu hora</h2>
+          <p class="panel-serv-txt">Ofrecemos mantenimiento: agenda con nosotros la hora y el presupuesto.</p>
+          <a class="boton boton-claro" href="contacto.html">Ir a contacto</a>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- 6. cómo trabajamos -->
+    <section class="seccion">
+      <div class="contenedor">
+
+        <div class="cabecera-seccion">
+          <h2 class="titulo-seccion">Cómo trabajamos</h2>
+          <p class="subtitulo">Cuatro pasos, sin sorpresas.</p>
+        </div>
+
+        <ol class="pasos-servicio">
+          <li class="paso-servicio">
+            <h3 class="paso-serv-tit">Inspeccionamos tu casa</h3>
+            <p class="paso-serv-txt">La revisamos contigo y anotamos lo que notas raro.</p>
+          </li>
+          <li class="paso-servicio">
+            <h3 class="paso-serv-tit">Diagnóstico y presupuesto</h3>
+            <p class="paso-serv-txt">Te decimos qué necesita y cuánto costaría, antes de reparar.</p>
+          </li>
+          <li class="paso-servicio">
+            <h3 class="paso-serv-tit">Reparación o armado</h3>
+            <p class="paso-serv-txt">Ajustamos tornillos, cambiamos piezas y equipamos según desees.</p>
+          </li>
+          <li class="paso-servicio">
+            <h3 class="paso-serv-tit">Prueba y entrega</h3>
+            <p class="paso-serv-txt">Probamos si todo funciona correctamente y te entregamos un plan para ayudarte a mantener tu hogar.</p>
+          </li>
+        </ol>
+
+      </div>
+    </section>
+
+    <!-- 7. preguntas frecuentes -->
+    <section class="seccion seccion-alterna">
+      <div class="contenedor preg-rejilla">
+
+        <div>
+          <h2 class="titulo-seccion">Preguntas frecuentes</h2>
+          <p class="subtitulo">Lo que más nos preguntan antes de empezar.</p>
+          <p class="preguntas-mas"><a class="enlace-flecha" href="contacto.html">¿Tienes otra pregunta? Escríbenos</a></p>
+        </div>
+
+        <div class="preguntas">
+          <details>
+            <summary>¿Cómo pueden equipar mi casa desde mis preferencias?</summary>
+            <div class="preguntas-cuerpo"><p>Revisa nuestros servicios y encontrarás toda la información detallada sobre los muebles que podemos fabricar por ti.</p></div>
+          </details>
+          <details>
+            <summary>¿Tienen herramientas disponibles?</summary>
+            <div class="preguntas-cuerpo"><p>Sí. Contamos con herramientas de trabajo manual y eléctricas en nuestro catálogo y en la tienda.</p></div>
+          </details>
+          <details>
+            <summary>¿Cada cuánto debo hacer mantenimiento?</summary>
+            <div class="preguntas-cuerpo"><p>Mensual, por lo general. Es primordial que revises tu casa cada cierto tiempo y busques ayuda al encontrar un problema que no entiendas.</p></div>
+          </details>
+          <details>
+            <summary>¿Cómo agendo la hora?</summary>
+            <div class="preguntas-cuerpo"><p>Desde la página de contacto o visitándonos en la tienda.</p></div>
+          </details>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. productos relacionados -->
+    <section class="seccion">
+      <div class="contenedor">
+
+        <div class="cabecera-seccion">
+          <h2 class="titulo-seccion">Productos relacionados</h2>
+          <p class="subtitulo">Recomendados por nuestros clientes y proveedores.</p>
+        </div>
+
+        <ul class="rel-lista">
+          <li>
+            <a class="relacionado" href="catalogo.html">
+              <h3 class="rel-titulo">Repuestos de bicicletas</h3>
+              <p class="rel-texto">Cadenas, frenos, cubiertas y cámaras.</p>
+            </a>
+          </li>
+          <li>
+            <a class="relacionado" href="catalogo.html">
+              <h3 class="rel-titulo">Bicicletas</h3>
+              <p class="rel-texto">Modelos de montaña y otros disponibles.</p>
+            </a>
+          </li>
+          <li>
+            <a class="relacionado" href="catalogo.html">
+              <h3 class="rel-titulo">Herramientas manuales</h3>
+              <p class="rel-texto">Llaves, alicates y juegos para tu taller.</p>
+            </a>
+          </li>
+          <li>
+            <a class="relacionado" href="catalogo.html">
+              <h3 class="rel-titulo">Seguridad</h3>
+              <p class="rel-texto">Candados para proteger tu bicicleta.</p>
+            </a>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- pie de página -->
+  <footer class="pie">
+      <div class="pie-interior">
+        <div class="pie-cuadricula">
+
+          <div class="pie-marca">
+            <a class="pie-logo" href="index.html">
+              <img src="IMG/compartidas/marca/Logo_footer.svg" alt="" width="56" height="56">
+              <span class="pie-nombre"><span class="pie-ferre">Ferre</span><span class="pie-luis">Luis</span></span>
+            </a>
+
+            <div class="pie-visitanos">
+              <h2 class="pie-titulo">Visítanos</h2>
+              <address class="pie-contacto">
+                <p class="pie-dato">
+                  <svg class="pie-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+                  <span class="pie-dato-texto">
+                    <span class="pie-etiqueta">Dirección</span>
+                    <span class="pie-dato-valor">Av. Circunvalación con calle 18 sector La Vaquera</span>
+                  </span>
+                </p>
+                <p class="pie-dato">
+                  <svg class="pie-icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+                  <span class="pie-dato-texto">
+                    <span class="pie-etiqueta">Teléfono</span>
+                    <span class="pie-dato-valor">+58 412-7614080 • +58 412-7851013</span>
+                  </span>
+                </p>
+              </address>
+            </div>
+          </div>
+
+          <nav class="pie-nav" aria-label="Explorar">
+            <h2 class="pie-titulo">Explorar</h2>
+            <ul class="pie-enlaces">
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="catalogo.html">Catálogo</a></li>
+              <li><a href="nosotros.html">Nosotros</a></li>
+              <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+          </nav>
+
+          <nav class="pie-nav" aria-label="Más información">
+            <h2 class="pie-titulo">Más información</h2>
+            <ul class="pie-enlaces">
+              <li><a href="desarrolladores.html">Desarrolladores</a></li>
+              <li><a href="ubicacion.html">Ubicación</a></li>
+              <li><a href="ayuda.html">Ayuda</a></li>
+            </ul>
+          </nav>
+
+          <div class="pie-siguenos">
+            <h2 class="pie-titulo">Síguenos</h2>
+            <ul class="pie-redes">
+              <li><a href="#" aria-label="Facebook"><img src="IMG/compartidas/sociales/facebook.svg" alt="" width="18" height="18"></a></li>
+              <li><a href="#" aria-label="Instagram"><img src="IMG/compartidas/sociales/instagram.svg" alt="" width="18" height="18"></a></li>
+              <li><a href="https://wa.me/584127614080" target="_blank" rel="noopener" aria-label="WhatsApp de Ferre Luis"><img src="IMG/compartidas/sociales/whatsapp.svg" alt="" width="18" height="18"></a></li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="pie-inferior">
+        <div class="pie-interior pie-inf-interior">
+          <p>© 2026 Ferre Luis. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+</body>
+</html>
