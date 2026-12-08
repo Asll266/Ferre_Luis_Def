@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Imagen pendiente">
+  <rect width="400" height="400" fill="none"/>
+  <g fill="none" stroke="#b9c4cf" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="104" y="112" width="192" height="152" rx="14"/>
+    <circle cx="154" cy="160" r="15"/>
+    <path d="M110 242l54-54 44 44 34-34 46 46"/>
+  </g>
+  <text x="200" y="318" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" fill="#9aa7b3">Imagen pendiente</text>
+</svg>

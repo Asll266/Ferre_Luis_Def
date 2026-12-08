@@ -122,7 +122,7 @@
     </section>
 
     <!-- 3. productos nuevos -->
-    <section class="seccion">
+    <section class="seccion" id="nuevos">
       <div class="contenedor">
 
         <h2 class="titulo-seccion">Productos nuevos</h2>
@@ -263,7 +263,7 @@
     </section>
 
     <!-- 4. productos destacados -->
-    <section class="seccion">
+    <section class="seccion" id="destacados">
       <div class="contenedor">
 
         <h2 class="titulo-seccion">Productos destacados</h2>
@@ -411,14 +411,14 @@
     <section class="seccion">
       <div class="contenedor">
 
-        <h2 class="titulo-seccion">Comprar por departamento</h2>
+        <h2 class="titulo-seccion titulo-deptos">Comprar por departamento</h2>
 
         <div class="deptos-rejilla">
-          <a href="catalogo.html" class="departamento">
+          <a href="#herramientas" class="departamento">
             <img src="IMG/productos/categorias/herramientas.png" alt="Herramientas">
             <span class="depto-titulo">Herramientas</span>
           </a>
-          <a href="servicios_carpinteria.html" class="departamento">
+          <a href="#carpinteria" class="departamento">
             <img src="IMG/productos/categorias/carpinteria.png" alt="Carpintería">
             <span class="depto-titulo">Carpintería</span>
           </a>
@@ -427,7 +427,151 @@
       </div>
     </section>
 
-    <!-- 6. información adicional (acordeón) -->
+    <!-- 6. departamento herramientas -->
+    <section class="seccion" id="herramientas">
+      <div class="contenedor">
+
+        <div class="cabecera-seccion">
+          <h2 class="titulo-seccion">Herramientas</h2>
+          <p class="subtitulo">Taladros, destornilladores, martillos y llaves para el taller y el hogar.</p>
+        </div>
+
+        <div class="depto-productos">
+
+          <article class="tarjeta-producto">
+            <div class="prod-cuerpo">
+              <div class="prod-img">
+                <img src="IMG/compartidas/tarjetas/placeholder-producto.svg" alt="Taladro percutor con maletín">
+              </div>
+              <div class="prod-info">
+                <span class="prod-cat">HERRAMIENTAS</span>
+                <h3 class="prod-nombre">Taladro Percutor 800 W 13 mm con Maletín</h3>
+                <p class="prod-desc">Velocidad variable, función de percusión y mandril de 13 mm; incluye juego de brocas y maletín.</p>
+                <p class="prod-precio">$59.90</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta-producto">
+            <div class="prod-cuerpo">
+              <div class="prod-img">
+                <img src="IMG/compartidas/tarjetas/placeholder-producto.svg" alt="Juego de destornilladores">
+              </div>
+              <div class="prod-info">
+                <span class="prod-cat">HERRAMIENTAS</span>
+                <h3 class="prod-nombre">Juego de Destornilladores 12 Piezas</h3>
+                <p class="prod-desc">Puntas planas y Phillips en acero cromo-vanadio, con mangos ergonómicos antideslizantes.</p>
+                <p class="prod-precio">$18.50</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta-producto">
+            <div class="prod-cuerpo">
+              <div class="prod-img">
+                <img src="IMG/compartidas/tarjetas/placeholder-producto.svg" alt="Martillo de carpintero">
+              </div>
+              <div class="prod-info">
+                <span class="prod-cat">HERRAMIENTAS</span>
+                <h3 class="prod-nombre">Martillo de Carpintero 16 oz</h3>
+                <p class="prod-desc">Cabeza de acero forjado y mango de fibra de vidrio con agarre amortiguado.</p>
+                <p class="prod-precio">$12.75</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta-producto">
+            <div class="prod-cuerpo">
+              <div class="prod-img">
+                <img src="IMG/compartidas/tarjetas/placeholder-producto.svg" alt="Llave ajustable">
+              </div>
+              <div class="prod-info">
+                <span class="prod-cat">HERRAMIENTAS</span>
+                <h3 class="prod-nombre">Llave Ajustable 10"</h3>
+                <p class="prod-desc">Acero cromo-vanadio con apertura de hasta 30 mm y acabado anticorrosivo.</p>
+                <p class="prod-precio">$14.20</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. departamento carpintería -->
+    <section class="seccion" id="carpinteria">
+      <div class="contenedor">
+
+        <div class="cabecera-seccion">
+          <h2 class="titulo-seccion">Carpintería</h2>
+          <p class="subtitulo">Maderas, adhesivos, barnices y lijas para tus proyectos de carpintería.</p>
+        </div>
+
+        <div class="depto-productos">
+
+          <article class="tarjeta-producto">
+            <div class="prod-cuerpo">
+              <div class="prod-img">
+                <img src="IMG/compartidas/tarjetas/placeholder-producto.svg" alt="Tabla de pino cepillada">
+              </div>
+              <div class="prod-info">
+                <span class="prod-cat">CARPINTERÍA</span>
+                <h3 class="prod-nombre">Tabla de Pino Cepillada 2" x 4" x 2 m</h3>
+                <p class="prod-desc">Madera seca y cepillada, lista para estructuras, muebles y reparaciones.</p>
+                <p class="prod-precio">$8.90</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta-producto">
+            <div class="prod-cuerpo">
+              <div class="prod-img">
+                <img src="IMG/compartidas/tarjetas/placeholder-producto.svg" alt="Cola para madera">
+              </div>
+              <div class="prod-info">
+                <span class="prod-cat">CARPINTERÍA</span>
+                <h3 class="prod-nombre">Cola para Madera 500 ml</h3>
+                <p class="prod-desc">Adhesivo de alta resistencia para uniones en madera; secado rápido y transparente.</p>
+                <p class="prod-precio">$6.50</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta-producto">
+            <div class="prod-cuerpo">
+              <div class="prod-img">
+                <img src="IMG/compartidas/tarjetas/placeholder-producto.svg" alt="Barniz marino brillante">
+              </div>
+              <div class="prod-info">
+                <span class="prod-cat">CARPINTERÍA</span>
+                <h3 class="prod-nombre">Barniz Marino Brillante 1 Galón</h3>
+                <p class="prod-desc">Protección contra humedad y rayos UV con acabado brillante para exteriores.</p>
+                <p class="prod-precio">$24.80</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta-producto">
+            <div class="prod-cuerpo">
+              <div class="prod-img">
+                <img src="IMG/compartidas/tarjetas/placeholder-producto.svg" alt="Lija para madera">
+              </div>
+              <div class="prod-info">
+                <span class="prod-cat">CARPINTERÍA</span>
+                <h3 class="prod-nombre">Lija para Madera Grano 120 (Pack 10)</h3>
+                <p class="prod-desc">Hojas de óxido de aluminio para acabados finos y alisado de superficies.</p>
+                <p class="prod-precio">$4.20</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. información adicional (acordeón) -->
     <section class="seccion">
       <div class="contenedor">
 

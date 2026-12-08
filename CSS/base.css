@@ -30,6 +30,7 @@
   --radio-boton:     10px;
   --radio-pildora: 50px;
   --margen-separador:10px;
+  --espacio-seccion: clamp(36px, 4vw, 60px);
   --velocidad:       .25s;
   --sombra-tarjeta:  0 8px 24px #0a192f0f;
 }
@@ -143,7 +144,8 @@ textarea:focus-visible {
   padding-inline: clamp(20px, 5vw, 64px);
 }
 
-.seccion { padding-block: clamp(56px, 8vw, 96px); }
+.seccion { padding-block: var(--espacio-seccion); }
+.seccion[id] { scroll-margin-top: calc(96px - var(--espacio-seccion)); }
 .seccion-alterna {
   background-color: var(--gris-fondo);
   border-block: 1px solid var(--gris-claro);
