@@ -234,7 +234,7 @@
   font-weight: bold;
 }
 
-/* equipo compacto y centrado (solo pagina Nosotros) */
+/* equipo centrado (pero solo de la pagina Nosotros) */
 .equipo-lista--nosotros {
   display: flex;
   flex-wrap: wrap;
